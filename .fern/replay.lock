@@ -78,19 +78,25 @@ generations:
     cli_version: unknown
     generator_versions:
       fernapi/fern-python-sdk: 5.12.11
-current_generation: 07777a7e4f619463f06413a481f98e6d0a94d4e4
+  - commit_sha: df2c6eafed97b4412680e96ae4d00cd944213ba4
+    tree_hash: 299d05f7c453236613424757bbcdef6a15aac2bc
+    timestamp: 2026-12-07T16:15:17.629Z
+    cli_version: unknown
+    generator_versions:
+      fernapi/fern-python-sdk: 5.12.11
+current_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
 patches:
   - id: patch-d1f3f0bc
-    content_hash: sha256:a7bf439cf2354dec066383d20f47cb8cde6da61294f930b3459451da241ef5e6
+    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
     original_commit: d1f3f0bcff05acf4cb03b80acb6a5fb30fb49842
     original_message: "chore(release): 5.10.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 07777a7e4f619463f06413a481f98e6d0a94d4e4
+    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..2fd129e 100644
+      index 10fa85a..3bcb57f 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -98,7 +104,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.0"
+      +version = "8.1.1"
        description = ""
        readme = "README.md"
        authors = []
@@ -110,7 +116,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.0"
+        version = "8.1.1"
         description = ""
         readme = "README.md"
         authors = []
@@ -203,16 +209,16 @@ patches:
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
   - id: patch-757de01e
-    content_hash: sha256:a7bf439cf2354dec066383d20f47cb8cde6da61294f930b3459451da241ef5e6
+    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
     original_commit: 757de01e71ac74b7ff88941ade1fbdd6566148ad
     original_message: "chore(release): 6.0.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 07777a7e4f619463f06413a481f98e6d0a94d4e4
+    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..2fd129e 100644
+      index 10fa85a..3bcb57f 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -220,7 +226,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.0"
+      +version = "8.1.1"
        description = ""
        readme = "README.md"
        authors = []
@@ -232,7 +238,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.0"
+        version = "8.1.1"
         description = ""
         readme = "README.md"
         authors = []
@@ -325,16 +331,16 @@ patches:
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
   - id: patch-adf7dc21
-    content_hash: sha256:a7bf439cf2354dec066383d20f47cb8cde6da61294f930b3459451da241ef5e6
+    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
     original_commit: adf7dc21d734d0ca905cbc3905af0fa7568ccb36
     original_message: "chore(release): 6.0.1 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 07777a7e4f619463f06413a481f98e6d0a94d4e4
+    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..2fd129e 100644
+      index 10fa85a..3bcb57f 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -342,7 +348,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.0"
+      +version = "8.1.1"
        description = ""
        readme = "README.md"
        authors = []
@@ -354,7 +360,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.0"
+        version = "8.1.1"
         description = ""
         readme = "README.md"
         authors = []
@@ -447,16 +453,16 @@ patches:
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
   - id: patch-623d1c20
-    content_hash: sha256:a7bf439cf2354dec066383d20f47cb8cde6da61294f930b3459451da241ef5e6
+    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
     original_commit: 623d1c209c9d817ee710d8060d1244c0bc9fe55b
     original_message: "chore(release): 7.0.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 07777a7e4f619463f06413a481f98e6d0a94d4e4
+    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..2fd129e 100644
+      index 10fa85a..3bcb57f 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -464,7 +470,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.0"
+      +version = "8.1.1"
        description = ""
        readme = "README.md"
        authors = []
@@ -476,7 +482,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.0"
+        version = "8.1.1"
         description = ""
         readme = "README.md"
         authors = []
@@ -569,16 +575,16 @@ patches:
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
   - id: patch-0b3a32f8
-    content_hash: sha256:a7bf439cf2354dec066383d20f47cb8cde6da61294f930b3459451da241ef5e6
+    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
     original_commit: 0b3a32f8ee2244535e1b03fbd84b7aa70ab0ccd7
     original_message: "chore(release): 7.1.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 07777a7e4f619463f06413a481f98e6d0a94d4e4
+    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..2fd129e 100644
+      index 10fa85a..3bcb57f 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -586,7 +592,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.0"
+      +version = "8.1.1"
        description = ""
        readme = "README.md"
        authors = []
@@ -598,7 +604,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.0"
+        version = "8.1.1"
         description = ""
         readme = "README.md"
         authors = []
@@ -691,16 +697,16 @@ patches:
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
   - id: patch-2ba0975a
-    content_hash: sha256:a7bf439cf2354dec066383d20f47cb8cde6da61294f930b3459451da241ef5e6
+    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
     original_commit: 2ba0975a1c5027d546938c70cd5d6e4630e10dd5
     original_message: "chore(release): 7.2.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 07777a7e4f619463f06413a481f98e6d0a94d4e4
+    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..2fd129e 100644
+      index 10fa85a..3bcb57f 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -708,7 +714,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.0"
+      +version = "8.1.1"
        description = ""
        readme = "README.md"
        authors = []
@@ -720,7 +726,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.0"
+        version = "8.1.1"
         description = ""
         readme = "README.md"
         authors = []
@@ -813,16 +819,16 @@ patches:
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
   - id: patch-8b19702f
-    content_hash: sha256:a7bf439cf2354dec066383d20f47cb8cde6da61294f930b3459451da241ef5e6
+    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
     original_commit: 8b19702f718dcfafe0e80dcfd49fd7e495b5f19d
     original_message: "chore(release): 7.3.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 07777a7e4f619463f06413a481f98e6d0a94d4e4
+    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..2fd129e 100644
+      index 10fa85a..3bcb57f 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -830,7 +836,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.0"
+      +version = "8.1.1"
        description = ""
        readme = "README.md"
        authors = []
@@ -842,7 +848,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.0"
+        version = "8.1.1"
         description = ""
         readme = "README.md"
         authors = []
@@ -935,16 +941,16 @@ patches:
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
   - id: patch-62298eba
-    content_hash: sha256:a7bf439cf2354dec066383d20f47cb8cde6da61294f930b3459451da241ef5e6
+    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
     original_commit: 62298ebaf9b93556380560709403f91c0cdffe93
     original_message: "chore(release): 7.4.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 07777a7e4f619463f06413a481f98e6d0a94d4e4
+    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..2fd129e 100644
+      index 10fa85a..3bcb57f 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -952,7 +958,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.0"
+      +version = "8.1.1"
        description = ""
        readme = "README.md"
        authors = []
@@ -964,7 +970,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.0"
+        version = "8.1.1"
         description = ""
         readme = "README.md"
         authors = []
@@ -1057,16 +1063,16 @@ patches:
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
   - id: patch-4c2684f6
-    content_hash: sha256:a7bf439cf2354dec066383d20f47cb8cde6da61294f930b3459451da241ef5e6
+    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
     original_commit: 4c2684f62532474a4a31051767986b6f995944ac
     original_message: "chore(release): 8.0.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 07777a7e4f619463f06413a481f98e6d0a94d4e4
+    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..2fd129e 100644
+      index 10fa85a..3bcb57f 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -1074,7 +1080,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.0"
+      +version = "8.1.1"
        description = ""
        readme = "README.md"
        authors = []
@@ -1086,7 +1092,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.0"
+        version = "8.1.1"
         description = ""
         readme = "README.md"
         authors = []
@@ -1179,16 +1185,16 @@ patches:
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
   - id: patch-0d6aa708
-    content_hash: sha256:a7bf439cf2354dec066383d20f47cb8cde6da61294f930b3459451da241ef5e6
+    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
     original_commit: 0d6aa708022b1a7485fcd1e09a4255f12729d485
     original_message: "chore(release): 8.1.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 07777a7e4f619463f06413a481f98e6d0a94d4e4
+    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..2fd129e 100644
+      index 10fa85a..3bcb57f 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -1196,7 +1202,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.0"
+      +version = "8.1.1"
        description = ""
        readme = "README.md"
        authors = []
@@ -1208,7 +1214,429 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.0"
+        version = "8.1.1"
+        description = ""
+        readme = "README.md"
+        authors = []
+        keywords = []
+        license = "Apache-2.0"
+        classifiers = [
+            "Intended Audience :: Developers",
+            "Programming Language :: Python",
+            "Programming Language :: Python :: 3",
+            "Programming Language :: Python :: 3.10",
+            "Programming Language :: Python :: 3.11",
+            "Programming Language :: Python :: 3.12",
+            "Programming Language :: Python :: 3.13",
+            "Programming Language :: Python :: 3.14",
+            "Programming Language :: Python :: 3.15",
+            "Operating System :: OS Independent",
+            "Operating System :: POSIX",
+            "Operating System :: MacOS",
+            "Operating System :: POSIX :: Linux",
+            "Operating System :: Microsoft :: Windows",
+            "Topic :: Software Development :: Libraries :: Python Modules",
+            "Typing :: Typed",
+            "License :: OSI Approved :: Apache Software License"
+        ]
+        packages = [
+            { include = "basis_theory", from = "src"}
+        ]
+
+        [tool.poetry.urls]
+        Repository = 'https://github.com/Basis-Theory/python-sdk'
+
+        [tool.poetry.dependencies]
+        python = "^3.10"
+        aiohttp = { version = ">=3.13.4,<4", optional = true, python = ">=3.9"}
+        httpx = ">=0.21.2"
+        httpx-aiohttp = { version = "0.1.8", optional = true, python = ">=3.9"}
+        pydantic = ">= 1.9.2"
+        pydantic-core = ">=2.18.2,<3.0.0"
+        typing_extensions = ">= 4.0.0"
+
+        [tool.poetry.group.dev.dependencies]
+        mypy = "==1.13.0"
+        pytest = "^9.0.3"
+        pytest-asyncio = "^1.0.0"
+        pytest-xdist = "^3.6.1"
+        python-dateutil = "^2.9.0"
+        types-python-dateutil = "^2.9.0.20240316"
+        urllib3 = ">=2.6.3,<3.0.0"
+        ruff = "==0.11.5"
+
+        [tool.pytest.ini_options]
+        testpaths = [ "tests" ]
+        asyncio_mode = "auto"
+        markers = [
+            "aiohttp: tests that require httpx_aiohttp to be installed",
+        ]
+
+        [tool.mypy]
+        plugins = ["pydantic.mypy"]
+
+        [tool.ruff]
+        line-length = 120
+
+        [tool.ruff.lint]
+        select = [
+            "E",  # pycodestyle errors
+            "F",  # pyflakes
+            "I",  # isort
+        ]
+        ignore = [
+            "E402",  # Module level import not at top of file
+            "E501",  # Line too long
+            "E711",  # Comparison to `None` should be `cond is not None`
+            "E712",  # Avoid equality comparisons to `True`; use `if ...:` checks
+            "E721",  # Use `is` and `is not` for type comparisons, or `isinstance()` for insinstance checks
+            "E722",  # Do not use bare `except`
+            "E731",  # Do not assign a `lambda` expression, use a `def`
+            "F821",  # Undefined name
+            "F841"   # Local variable ... is assigned to but never used
+        ]
+
+        [tool.ruff.lint.isort]
+        section-order = ["future", "standard-library", "third-party", "first-party"]
+
+        [build-system]
+        requires = ["poetry-core"]
+        build-backend = "poetry.core.masonry.api"
+
+        [tool.poetry.extras]
+        aiohttp=["aiohttp", "httpx-aiohttp"]
+    user_owned: true
+  - id: patch-b4c0ad56
+    content_hash: sha256:3662c6b7628e05e39cc1912f0c28655e78849bad3ce9eeb1708f03472cda26a2
+    original_commit: b4c0ad56527810963a02ad5c4b08c994433349e5
+    original_message: "docs(ENG-13022): explain network token delete conflicts (#154)"
+    original_author: Enrique Diaz Delgado <39757384+quique280@users.noreply.github.com>
+    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
+    files:
+      - README.md
+    patch_content: |
+      diff --git a/README.md b/README.md
+      index 2f06522..0e55b41 100644
+      --- a/README.md
+      +++ b/README.md
+      @@ -13,6 +13,7 @@ The BasisTheory Python library provides convenient access to the BasisTheory API
+       - [Environments](#environments)
+       - [Async Client](#async-client)
+       - [Exception Handling](#exception-handling)
+      +  - [Network Token Delete Conflicts](#network-token-delete-conflicts)
+       - [Pagination](#pagination)
+       - [Advanced](#advanced)
+         - [Access Raw Response Data](#access-raw-response-data)
+      @@ -95,6 +96,29 @@ except ApiError as e:
+           print(e.body)
+       ```
+       
+      +### Network Token Delete Conflicts
+      +
+      +Deleting a network token can return `409 Conflict` when the token's state prevents deletion. Catch `ConflictError` to read the `ProblemDetails` response through `error.body`. `ConflictError` extends `ApiError`, so existing generic error handlers still work.
+      +
+      +```python
+      +from basis_theory import BasisTheory, ConflictError
+      +
+      +client = BasisTheory(api_key="<value>")
+      +
+      +try:
+      +    client.network_tokens.delete(
+      +        id="<network_token_id>",
+      +        request_options={"max_retries": 0},
+      +    )
+      +except ConflictError as error:
+      +    print(error.status_code)
+      +    print(error.body.detail)
+      +```
+      +
+      +The Python SDK retries `409` by default. Setting `max_retries` to `0` disables all automatic retries for this call, including retries for transient failures.
+      +
+      +Do not automatically retry a token-state conflict. Retrieve the token in the same tenant and merchant context, then decide whether another operation is needed. See [Lifecycle errors and retries](https://developers.basistheory.com/docs/api/network-tokens/network-tokens#lifecycle-errors-and-retries) for guidance on handling conflicts and retrying transient failures.
+      +
+       ## Pagination
+       
+       Paginated requests will return a `SyncPager` or `AsyncPager`, which can be used as generators for the underlying object.
+    theirs_snapshot:
+      README.md: |+
+        # BasisTheory Python Library
+
+        [![fern shield](https://img.shields.io/badge/%F0%9F%8C%BF-Built%20with%20Fern-brightgreen)](https://buildwithfern.com?utm_source=github&utm_medium=github&utm_campaign=readme&utm_source=https%3A%2F%2Fgithub.com%2FBasis-Theory%2Fpython-sdk)
+        [![pypi](https://img.shields.io/pypi/v/BasisTheoryClient)](https://pypi.python.org/pypi/BasisTheoryClient)
+
+        The BasisTheory Python library provides convenient access to the BasisTheory APIs from Python.
+
+        ## Table of Contents
+
+        - [Documentation](#documentation)
+        - [Installation](#installation)
+        - [Usage](#usage)
+        - [Environments](#environments)
+        - [Async Client](#async-client)
+        - [Exception Handling](#exception-handling)
+          - [Network Token Delete Conflicts](#network-token-delete-conflicts)
+        - [Pagination](#pagination)
+        - [Advanced](#advanced)
+          - [Access Raw Response Data](#access-raw-response-data)
+          - [Retries](#retries)
+          - [Timeouts](#timeouts)
+          - [Custom Client](#custom-client)
+        - [Contributing](#contributing)
+        - [Reference](#reference)
+
+        ## Documentation
+
+        API reference documentation is available [here](https://api.basistheory.com).
+
+        ## Installation
+
+        ```sh
+        pip install BasisTheoryClient
+        ```
+
+        ## Usage
+
+        Instantiate and use the client with the following:
+
+        ```python
+        from basis_theory import BasisTheory
+
+        client = BasisTheory(
+            api_key="<value>",
+        )
+
+        client.tenants.self_.get()
+        ```
+
+        ## Environments
+
+        This SDK allows you to configure different environments for API requests.
+
+        ```python
+        from basis_theory import BasisTheory
+        from basis_theory.environment import BasisTheoryEnvironment
+
+        client = BasisTheory(
+            environment=BasisTheoryEnvironment.DEFAULT,
+        )
+        ```
+
+        ## Async Client
+
+        The SDK also exports an `async` client so that you can make non-blocking calls to our API. Note that if you are constructing an Async httpx client class to pass into this client, use `httpx.AsyncClient()` instead of `httpx.Client()` (e.g. for the `httpx_client` parameter of this client).
+
+        ```python
+        import asyncio
+
+        from basis_theory import AsyncBasisTheory
+
+        client = AsyncBasisTheory(
+            api_key="<value>",
+        )
+
+
+        async def main() -> None:
+            await client.tenants.self_.get()
+
+
+        asyncio.run(main())
+        ```
+
+        ## Exception Handling
+
+        When the API returns a non-success status code (4xx or 5xx response), a subclass of the following error
+        will be thrown.
+
+        ```python
+        from basis_theory.core.api_error import ApiError
+
+        try:
+            client.tenants.self_.get()
+        except ApiError as e:
+            print(e.status_code)
+            print(e.body)
+        ```
+
+        ### Network Token Delete Conflicts
+
+        Deleting a network token can return `409 Conflict` when the token's state prevents deletion. Catch `ConflictError` to read the `ProblemDetails` response through `error.body`. `ConflictError` extends `ApiError`, so existing generic error handlers still work.
+
+        ```python
+        from basis_theory import BasisTheory, ConflictError
+
+        client = BasisTheory(api_key="<value>")
+
+        try:
+            client.network_tokens.delete(
+                id="<network_token_id>",
+                request_options={"max_retries": 0},
+            )
+        except ConflictError as error:
+            print(error.status_code)
+            print(error.body.detail)
+        ```
+
+        The Python SDK retries `409` by default. Setting `max_retries` to `0` disables all automatic retries for this call, including retries for transient failures.
+
+        Do not automatically retry a token-state conflict. Retrieve the token in the same tenant and merchant context, then decide whether another operation is needed. See [Lifecycle errors and retries](https://developers.basistheory.com/docs/api/network-tokens/network-tokens#lifecycle-errors-and-retries) for guidance on handling conflicts and retrying transient failures.
+
+        ## Pagination
+
+        Paginated requests will return a `SyncPager` or `AsyncPager`, which can be used as generators for the underlying object.
+
+        ```python
+        from basis_theory import BasisTheory
+
+        client = BasisTheory(
+            api_key="<value>",
+        )
+
+        client.applications.list(
+            id=[
+                "id"
+            ],
+            type=[
+                "type"
+            ],
+            page=1,
+            start="start",
+            size=1,
+        )
+        ```
+
+        ```python
+        # You can also iterate through pages and access the typed response per page
+        pager = client.applications.list(...)
+        for page in pager.iter_pages():
+            print(page.response)  # access the typed response for each page
+            for item in page:
+                print(item)
+        ```
+
+        ## Advanced
+
+        ### Access Raw Response Data
+
+        The SDK provides access to raw response data, including headers, through the `.with_raw_response` property.
+        The `.with_raw_response` property returns a "raw" client that can be used to access the `.headers` and `.data` attributes.
+
+        ```python
+        from basis_theory import BasisTheory
+
+        client = BasisTheory(...)
+        response = client.tenants.self_.with_raw_response.get()
+        print(response.headers)  # access the response headers
+        print(response.status_code)  # access the response status code
+        print(response.data)  # access the underlying object
+        ```
+
+        ### Retries
+
+        The SDK is instrumented with automatic retries with exponential backoff. A request will be retried as long
+        as the request is deemed retryable and the number of retry attempts has not grown larger than the configured
+        retry limit (default: 2).
+
+        Which status codes are retried depends on the `retryStatusCodes` generator configuration:
+
+        **`legacy`** (current default): retries on
+        - [408](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/408) (Timeout)
+        - [409](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/409) (Conflict)
+        - [429](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429) (Too Many Requests)
+        - [5XX](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status#server_error_responses) (All server errors, including 500)
+
+        **`recommended`**: retries on
+        - [408](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/408) (Timeout)
+        - [409](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/409) (Conflict)
+        - [429](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429) (Too Many Requests)
+        - [502](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502) (Bad Gateway)
+        - [503](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503) (Service Unavailable)
+        - [504](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/504) (Gateway Timeout)
+
+        Use the `max_retries` request option to configure this behavior.
+
+        ```python
+        client.tenants.self_.get(request_options={
+            "max_retries": 1
+        })
+        ```
+
+        ### Timeouts
+
+        The SDK defaults to a 60 second timeout. You can configure this with a timeout option at the client or request level.
+
+        ```python
+        from basis_theory import BasisTheory
+
+        client = BasisTheory(..., timeout=20.0)
+
+        # Override timeout for a specific method
+        client.tenants.self_.get(request_options={
+            "timeout_in_seconds": 1
+        })
+        ```
+
+        ### Custom Client
+
+        You can override the `httpx` client to customize it for your use-case. Some common use-cases include support for proxies
+        and transports.
+
+        ```python
+        import httpx
+        from basis_theory import BasisTheory
+
+        client = BasisTheory(
+            ...,
+            httpx_client=httpx.Client(
+                proxy="http://my.test.proxy.example.com",
+                transport=httpx.HTTPTransport(local_address="0.0.0.0"),
+            ),
+        )
+        ```
+
+        ## Contributing
+
+        While we value open-source contributions to this SDK, this library is generated programmatically.
+        Additions made directly to this library would have to be moved over to our generation code,
+        otherwise they would be overwritten upon the next generated release. Feel free to open a PR as
+        a proof of concept, but know that we will not be able to merge it as-is. We suggest opening
+        an issue first to discuss with us!
+
+        On the other hand, contributions to the README are always very welcome!
+        ## Reference
+
+        A full reference for this library is available [here](https://github.com/Basis-Theory/python-sdk/blob/HEAD/./reference.md).
+
+  - id: patch-4737f042
+    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
+    original_commit: 4737f042eff70a86e5457c2e22ea0e1e615aab8f
+    original_message: "chore(release): 8.1.1 [skip ci]"
+    original_author: semantic-release-bot <semantic-release-bot@martynus.net>
+    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
+    files:
+      - pyproject.toml
+    patch_content: |
+      diff --git a/pyproject.toml b/pyproject.toml
+      index 10fa85a..3bcb57f 100644
+      --- a/pyproject.toml
+      +++ b/pyproject.toml
+      @@ -4,7 +4,7 @@ dynamic = ["version"]
+       
+       [tool.poetry]
+       name = "BasisTheoryClient"
+      -version = "0.0.1"
+      +version = "8.1.1"
+       description = ""
+       readme = "README.md"
+       authors = []
+    theirs_snapshot:
+      pyproject.toml: |
+        [project]
+        name = "BasisTheoryClient"
+        dynamic = ["version"]
+
+        [tool.poetry]
+        name = "BasisTheoryClient"
+        version = "8.1.1"
         description = ""
         readme = "README.md"
         authors = []
