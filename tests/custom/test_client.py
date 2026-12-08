@@ -414,6 +414,55 @@ def test_should_support_token_lifecycle(cleanup) -> None:
     except NotFoundError:
         pass
 
+def test_should_create_and_update_token(cleanup) -> None:
+    client = new_private_client()
+    data = "Sensitive Value " + str(uuid.uuid4())
+    token = client.tokens.create(
+        type="token",
+        data=data,
+        mask="{{ data | reveal_last: 4 }}",
+        containers=["/general/high/"],
+        metadata={
+            "nonSensitiveField": "Non-Sensitive Value"
+        },
+        search_indexes=["{{ data }}", "{{ data | last4 }}"],
+        fingerprint_expression="{{ data }}",
+        deduplicate_token=False,
+    )
+    token_id = token.id
+    assert token_id is not None
+    cleanup(client.tokens.delete, token_id)
+
+    updated_token = client.tokens.update(
+        id=token_id,
+        data=data,
+        mask="{{ data | reveal_last: 4 }}",
+        metadata={
+            "nonSensitiveField": "Non-Sensitive Value"
+        },
+        search_indexes=["{{ data }}", "{{ data | last4 }}"],
+        fingerprint_expression="{{ data }}",
+    )
+    assert updated_token.id == token_id
+
+def test_should_deduplicate_token(cleanup) -> None:
+    client = new_private_client()
+    data = "Sensitive Value " + str(uuid.uuid4())
+
+    def create_deduplicated_token():
+        return client.tokens.create(
+            type="token",
+            data=data,
+            fingerprint_expression="{{ data }}",
+            deduplicate_token=True,
+        )
+
+    token = create_deduplicated_token()
+    cleanup(client.tokens.delete, token.id)
+
+    duplicate = create_deduplicated_token()
+    assert duplicate.id == token.id
+
 def test_should_support_idempotency_header() -> None:
     client = new_private_client()
     idempotency_key = str(uuid.uuid4())
@@ -423,11 +472,15 @@ def test_should_support_idempotency_header() -> None:
 
     assert firstTokenId == secondTokenId
 
-def skip_test_should_support_correlation_id_header() -> None:
-    client = new_private_client()
-    correlation_id = str(uuid.uuid4())
+def test_should_support_correlation_id_header() -> None:
+    client = BasisTheory(
+        api_key=os.getenv('BT_MGT_API_KEY'),
+        base_url=os.getenv('BT_API_URL'),
+        correlation_id=str(uuid.uuid4())
+    )
 
-    client.tenants.self_(correlation_id=correlation_id).get()
+    actual = client.tenants.self_.get()
+    assert actual.name == 'SDK Integration Tests'
 
 def test_should_paginate_on_list_v2() -> None:
     client = new_private_client()
