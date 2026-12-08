@@ -414,6 +414,24 @@ def test_should_support_token_lifecycle(cleanup) -> None:
     except NotFoundError:
         pass
 
+def test_should_deduplicate_token(cleanup) -> None:
+    client = new_private_client()
+    data = "Sensitive Value " + str(uuid.uuid4())
+
+    def create_deduplicated_token():
+        return client.tokens.create(
+            type="token",
+            data=data,
+            fingerprint_expression="{{ data }}",
+            deduplicate_token=True,
+        )
+
+    token = create_deduplicated_token()
+    cleanup(client.tokens.delete, token.id)
+
+    duplicate = create_deduplicated_token()
+    assert duplicate.id == token.id
+
 def test_should_support_idempotency_header() -> None:
     client = new_private_client()
     idempotency_key = str(uuid.uuid4())
