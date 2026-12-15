@@ -84,14 +84,20 @@ generations:
     cli_version: unknown
     generator_versions:
       fernapi/fern-python-sdk: 5.12.11
-current_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
+  - commit_sha: f4a3083df8629e89327e20e9fdb7dd16c2aa59c8
+    tree_hash: 98623695c33cde558e73c8192dd9413bb0073427
+    timestamp: 2026-12-15T20:23:51.443Z
+    cli_version: unknown
+    generator_versions:
+      fernapi/fern-python-sdk: 5.12.11
+current_generation: f4a3083df8629e89327e20e9fdb7dd16c2aa59c8
 patches:
   - id: patch-d1f3f0bc
     content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
     original_commit: d1f3f0bcff05acf4cb03b80acb6a5fb30fb49842
     original_message: "chore(release): 5.10.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
+    base_generation: f4a3083df8629e89327e20e9fdb7dd16c2aa59c8
     files:
       - pyproject.toml
     patch_content: |
@@ -213,7 +219,7 @@ patches:
     original_commit: 757de01e71ac74b7ff88941ade1fbdd6566148ad
     original_message: "chore(release): 6.0.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
+    base_generation: f4a3083df8629e89327e20e9fdb7dd16c2aa59c8
     files:
       - pyproject.toml
     patch_content: |
@@ -335,7 +341,7 @@ patches:
     original_commit: adf7dc21d734d0ca905cbc3905af0fa7568ccb36
     original_message: "chore(release): 6.0.1 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
+    base_generation: f4a3083df8629e89327e20e9fdb7dd16c2aa59c8
     files:
       - pyproject.toml
     patch_content: |
@@ -457,7 +463,7 @@ patches:
     original_commit: 623d1c209c9d817ee710d8060d1244c0bc9fe55b
     original_message: "chore(release): 7.0.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
+    base_generation: f4a3083df8629e89327e20e9fdb7dd16c2aa59c8
     files:
       - pyproject.toml
     patch_content: |
@@ -579,7 +585,7 @@ patches:
     original_commit: 0b3a32f8ee2244535e1b03fbd84b7aa70ab0ccd7
     original_message: "chore(release): 7.1.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
+    base_generation: f4a3083df8629e89327e20e9fdb7dd16c2aa59c8
     files:
       - pyproject.toml
     patch_content: |
@@ -701,7 +707,7 @@ patches:
     original_commit: 2ba0975a1c5027d546938c70cd5d6e4630e10dd5
     original_message: "chore(release): 7.2.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
+    base_generation: f4a3083df8629e89327e20e9fdb7dd16c2aa59c8
     files:
       - pyproject.toml
     patch_content: |
@@ -823,7 +829,7 @@ patches:
     original_commit: 8b19702f718dcfafe0e80dcfd49fd7e495b5f19d
     original_message: "chore(release): 7.3.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
+    base_generation: f4a3083df8629e89327e20e9fdb7dd16c2aa59c8
     files:
       - pyproject.toml
     patch_content: |
@@ -945,7 +951,7 @@ patches:
     original_commit: 62298ebaf9b93556380560709403f91c0cdffe93
     original_message: "chore(release): 7.4.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
+    base_generation: f4a3083df8629e89327e20e9fdb7dd16c2aa59c8
     files:
       - pyproject.toml
     patch_content: |
@@ -1067,7 +1073,7 @@ patches:
     original_commit: 4c2684f62532474a4a31051767986b6f995944ac
     original_message: "chore(release): 8.0.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
+    base_generation: f4a3083df8629e89327e20e9fdb7dd16c2aa59c8
     files:
       - pyproject.toml
     patch_content: |
@@ -1189,7 +1195,7 @@ patches:
     original_commit: 0d6aa708022b1a7485fcd1e09a4255f12729d485
     original_message: "chore(release): 8.1.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
+    base_generation: f4a3083df8629e89327e20e9fdb7dd16c2aa59c8
     files:
       - pyproject.toml
     patch_content: |
@@ -1311,7 +1317,7 @@ patches:
     original_commit: b4c0ad56527810963a02ad5c4b08c994433349e5
     original_message: "docs(ENG-13022): explain network token delete conflicts (#154)"
     original_author: Enrique Diaz Delgado <39757384+quique280@users.noreply.github.com>
-    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
+    base_generation: f4a3083df8629e89327e20e9fdb7dd16c2aa59c8
     files:
       - README.md
     patch_content: |
@@ -1606,12 +1612,13 @@ patches:
 
         A full reference for this library is available [here](https://github.com/Basis-Theory/python-sdk/blob/HEAD/./reference.md).
 
+    user_owned: true
   - id: patch-4737f042
     content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
     original_commit: 4737f042eff70a86e5457c2e22ea0e1e615aab8f
     original_message: "chore(release): 8.1.1 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: df2c6eafed97b4412680e96ae4d00cd944213ba4
+    base_generation: f4a3083df8629e89327e20e9fdb7dd16c2aa59c8
     files:
       - pyproject.toml
     patch_content: |
@@ -1727,3 +1734,4 @@ patches:
 
         [tool.poetry.extras]
         aiohttp=["aiohttp", "httpx-aiohttp"]
+    user_owned: true
