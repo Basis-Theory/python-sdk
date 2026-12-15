@@ -8037,7 +8037,7 @@ client.apple_pay.merchant.get(
 </dl>
 </details>
 
-<details><summary><code>client.apple_pay.merchant.<a href="src/basis_theory/apple_pay/merchant/client.py">delete</a>(...)</code></summary>
+<details><summary><code>client.apple_pay.merchant.<a href="src/basis_theory/apple_pay/merchant/client.py">delete</a>(...) -> ApplePayMerchant</code></summary>
 <dl>
 <dd>
 
@@ -8077,6 +8077,74 @@ client.apple_pay.merchant.delete(
 <dd>
 
 **id:** `str` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `typing.Optional[RequestOptions]` — Request-specific configuration.
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.apple_pay.merchant.<a href="src/basis_theory/apple_pay/merchant/client.py">list</a>(...) -> ApplePayMerchantApplePayMerchantListResponse</code></summary>
+<dl>
+<dd>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```python
+from basis_theory import BasisTheory
+from basis_theory.environment import BasisTheoryEnvironment
+
+client = BasisTheory(
+    api_key="<value>",
+    environment=BasisTheoryEnvironment.DEFAULT,
+)
+
+client.apple_pay.merchant.list(
+    start="start",
+    size=1,
+)
+
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**start:** `typing.Optional[str]` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**size:** `typing.Optional[int]` 
     
 </dd>
 </dl>
@@ -8379,7 +8447,7 @@ client.apple_pay.domain.register_all()
 </details>
 
 ## ApplePay Session
-<details><summary><code>client.apple_pay.session.<a href="src/basis_theory/apple_pay/session/client.py">create</a>(...) -> str</code></summary>
+<details><summary><code>client.apple_pay.session.<a href="src/basis_theory/apple_pay/session/client.py">create</a>(...) -> typing.Dict[str, typing.Any]</code></summary>
 <dl>
 <dd>
 
@@ -8529,7 +8597,7 @@ client.apple_pay.merchant.certificates.get(
 </dl>
 </details>
 
-<details><summary><code>client.apple_pay.merchant.certificates.<a href="src/basis_theory/apple_pay/merchant/certificates/client.py">delete</a>(...)</code></summary>
+<details><summary><code>client.apple_pay.merchant.certificates.<a href="src/basis_theory/apple_pay/merchant/certificates/client.py">delete</a>(...) -> ApplePayMerchantCertificates</code></summary>
 <dl>
 <dd>
 
@@ -8578,6 +8646,83 @@ client.apple_pay.merchant.certificates.delete(
 <dd>
 
 **id:** `str` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**request_options:** `typing.Optional[RequestOptions]` — Request-specific configuration.
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.apple_pay.merchant.certificates.<a href="src/basis_theory/apple_pay/merchant/certificates/client.py">list</a>(...) -> ApplePayMerchantCertificatesApplePayMerchantListResponse</code></summary>
+<dl>
+<dd>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```python
+from basis_theory import BasisTheory
+from basis_theory.environment import BasisTheoryEnvironment
+
+client = BasisTheory(
+    api_key="<value>",
+    environment=BasisTheoryEnvironment.DEFAULT,
+)
+
+client.apple_pay.merchant.certificates.list(
+    merchant_id="merchantId",
+    start="start",
+    size=1,
+)
+
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**merchant_id:** `str` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**start:** `typing.Optional[str]` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**size:** `typing.Optional[int]` 
     
 </dd>
 </dl>
@@ -8818,7 +8963,7 @@ client.google_pay.merchant.get(
 </dl>
 </details>
 
-<details><summary><code>client.google_pay.merchant.<a href="src/basis_theory/google_pay/merchant/client.py">delete</a>(...)</code></summary>
+<details><summary><code>client.google_pay.merchant.<a href="src/basis_theory/google_pay/merchant/client.py">delete</a>(...) -> GooglePayMerchant</code></summary>
 <dl>
 <dd>
 
@@ -9003,7 +9148,7 @@ client.google_pay.merchant.certificates.get(
 </dl>
 </details>
 
-<details><summary><code>client.google_pay.merchant.certificates.<a href="src/basis_theory/google_pay/merchant/certificates/client.py">delete</a>(...)</code></summary>
+<details><summary><code>client.google_pay.merchant.certificates.<a href="src/basis_theory/google_pay/merchant/certificates/client.py">delete</a>(...) -> GooglePayMerchantCertificates</code></summary>
 <dl>
 <dd>
 

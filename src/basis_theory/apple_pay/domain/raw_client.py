@@ -254,7 +254,7 @@ class RawDomainClient:
         Returns
         -------
         HttpResponse[ApplePayDomainRegistrationResponse]
-            Accepted
+            Success
         """
         _response = self._client_wrapper.httpx_client.request(
             "apple-pay/domain-registration",
@@ -576,7 +576,7 @@ class AsyncRawDomainClient:
         Returns
         -------
         AsyncHttpResponse[ApplePayDomainRegistrationResponse]
-            Accepted
+            Success
         """
         _response = await self._client_wrapper.httpx_client.request(
             "apple-pay/domain-registration",
