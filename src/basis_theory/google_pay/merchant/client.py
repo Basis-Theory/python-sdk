@@ -61,7 +61,7 @@ class MerchantClient:
         _response = self._raw_client.get(id, request_options=request_options)
         return _response.data
 
-    def delete(self, id: str, *, request_options: typing.Optional[RequestOptions] = None) -> None:
+    def delete(self, id: str, *, request_options: typing.Optional[RequestOptions] = None) -> GooglePayMerchant:
         """
         Parameters
         ----------
@@ -72,7 +72,8 @@ class MerchantClient:
 
         Returns
         -------
-        None
+        GooglePayMerchant
+            Success
 
         Examples
         --------
@@ -184,7 +185,7 @@ class AsyncMerchantClient:
         _response = await self._raw_client.get(id, request_options=request_options)
         return _response.data
 
-    async def delete(self, id: str, *, request_options: typing.Optional[RequestOptions] = None) -> None:
+    async def delete(self, id: str, *, request_options: typing.Optional[RequestOptions] = None) -> GooglePayMerchant:
         """
         Parameters
         ----------
@@ -195,7 +196,8 @@ class AsyncMerchantClient:
 
         Returns
         -------
-        None
+        GooglePayMerchant
+            Success
 
         Examples
         --------

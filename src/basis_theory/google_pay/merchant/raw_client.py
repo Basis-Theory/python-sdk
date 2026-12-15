@@ -98,7 +98,9 @@ class RawMerchantClient:
             )
         raise ApiError(status_code=_response.status_code, headers=dict(_response.headers), body=_response_json)
 
-    def delete(self, id: str, *, request_options: typing.Optional[RequestOptions] = None) -> HttpResponse[None]:
+    def delete(
+        self, id: str, *, request_options: typing.Optional[RequestOptions] = None
+    ) -> HttpResponse[GooglePayMerchant]:
         """
         Parameters
         ----------
@@ -109,7 +111,8 @@ class RawMerchantClient:
 
         Returns
         -------
-        HttpResponse[None]
+        HttpResponse[GooglePayMerchant]
+            Success
         """
         _response = self._client_wrapper.httpx_client.request(
             f"google-pay/merchant-registration/{encode_path_param(id)}",
@@ -118,7 +121,14 @@ class RawMerchantClient:
         )
         try:
             if 200 <= _response.status_code < 300:
-                return HttpResponse(response=_response, data=None)
+                _data = typing.cast(
+                    GooglePayMerchant,
+                    parse_obj_as(
+                        type_=GooglePayMerchant,  # type: ignore
+                        object_=_response.json(),
+                    ),
+                )
+                return HttpResponse(response=_response, data=_data)
             if _response.status_code == 401:
                 raise UnauthorizedError(
                     headers=dict(_response.headers),
@@ -313,7 +323,7 @@ class AsyncRawMerchantClient:
 
     async def delete(
         self, id: str, *, request_options: typing.Optional[RequestOptions] = None
-    ) -> AsyncHttpResponse[None]:
+    ) -> AsyncHttpResponse[GooglePayMerchant]:
         """
         Parameters
         ----------
@@ -324,7 +334,8 @@ class AsyncRawMerchantClient:
 
         Returns
         -------
-        AsyncHttpResponse[None]
+        AsyncHttpResponse[GooglePayMerchant]
+            Success
         """
         _response = await self._client_wrapper.httpx_client.request(
             f"google-pay/merchant-registration/{encode_path_param(id)}",
@@ -333,7 +344,14 @@ class AsyncRawMerchantClient:
         )
         try:
             if 200 <= _response.status_code < 300:
-                return AsyncHttpResponse(response=_response, data=None)
+                _data = typing.cast(
+                    GooglePayMerchant,
+                    parse_obj_as(
+                        type_=GooglePayMerchant,  # type: ignore
+                        object_=_response.json(),
+                    ),
+                )
+                return AsyncHttpResponse(response=_response, data=_data)
             if _response.status_code == 401:
                 raise UnauthorizedError(
                     headers=dict(_response.headers),

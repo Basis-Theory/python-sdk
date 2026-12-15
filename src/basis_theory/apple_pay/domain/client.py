@@ -127,7 +127,7 @@ class DomainClient:
         Returns
         -------
         ApplePayDomainRegistrationResponse
-            Accepted
+            Success
 
         Examples
         --------
@@ -285,7 +285,7 @@ class AsyncDomainClient:
         Returns
         -------
         ApplePayDomainRegistrationResponse
-            Accepted
+            Success
 
         Examples
         --------

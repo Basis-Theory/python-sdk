@@ -10,9 +10,11 @@ from ....core.jsonable_encoder import encode_path_param
 from ....core.parse_error import ParsingError
 from ....core.pydantic_utilities import parse_obj_as
 from ....core.request_options import RequestOptions
+from ....errors.conflict_error import ConflictError
 from ....errors.forbidden_error import ForbiddenError
 from ....errors.not_found_error import NotFoundError
 from ....errors.unauthorized_error import UnauthorizedError
+from ....errors.unprocessable_entity_error import UnprocessableEntityError
 from ....types.google_pay_merchant_certificates import GooglePayMerchantCertificates
 from ....types.problem_details import ProblemDetails
 from pydantic import ValidationError
@@ -102,7 +104,7 @@ class RawCertificatesClient:
 
     def delete(
         self, merchant_id: str, id: str, *, request_options: typing.Optional[RequestOptions] = None
-    ) -> HttpResponse[None]:
+    ) -> HttpResponse[GooglePayMerchantCertificates]:
         """
         Parameters
         ----------
@@ -115,7 +117,8 @@ class RawCertificatesClient:
 
         Returns
         -------
-        HttpResponse[None]
+        HttpResponse[GooglePayMerchantCertificates]
+            Success
         """
         _response = self._client_wrapper.httpx_client.request(
             f"google-pay/merchant-registration/{encode_path_param(merchant_id)}/certificates/{encode_path_param(id)}",
@@ -124,7 +127,14 @@ class RawCertificatesClient:
         )
         try:
             if 200 <= _response.status_code < 300:
-                return HttpResponse(response=_response, data=None)
+                _data = typing.cast(
+                    GooglePayMerchantCertificates,
+                    parse_obj_as(
+                        type_=GooglePayMerchantCertificates,  # type: ignore
+                        object_=_response.json(),
+                    ),
+                )
+                return HttpResponse(response=_response, data=_data)
             if _response.status_code == 401:
                 raise UnauthorizedError(
                     headers=dict(_response.headers),
@@ -248,6 +258,28 @@ class RawCertificatesClient:
                         ),
                     ),
                 )
+            if _response.status_code == 409:
+                raise ConflictError(
+                    headers=dict(_response.headers),
+                    body=typing.cast(
+                        ProblemDetails,
+                        parse_obj_as(
+                            type_=ProblemDetails,  # type: ignore
+                            object_=_response.json(),
+                        ),
+                    ),
+                )
+            if _response.status_code == 422:
+                raise UnprocessableEntityError(
+                    headers=dict(_response.headers),
+                    body=typing.cast(
+                        ProblemDetails,
+                        parse_obj_as(
+                            type_=ProblemDetails,  # type: ignore
+                            object_=_response.json(),
+                        ),
+                    ),
+                )
             _response_json = _response.json()
         except JSONDecodeError:
             raise ApiError(status_code=_response.status_code, headers=dict(_response.headers), body=_response.text)
@@ -339,7 +371,7 @@ class AsyncRawCertificatesClient:
 
     async def delete(
         self, merchant_id: str, id: str, *, request_options: typing.Optional[RequestOptions] = None
-    ) -> AsyncHttpResponse[None]:
+    ) -> AsyncHttpResponse[GooglePayMerchantCertificates]:
         """
         Parameters
         ----------
@@ -352,7 +384,8 @@ class AsyncRawCertificatesClient:
 
         Returns
         -------
-        AsyncHttpResponse[None]
+        AsyncHttpResponse[GooglePayMerchantCertificates]
+            Success
         """
         _response = await self._client_wrapper.httpx_client.request(
             f"google-pay/merchant-registration/{encode_path_param(merchant_id)}/certificates/{encode_path_param(id)}",
@@ -361,7 +394,14 @@ class AsyncRawCertificatesClient:
         )
         try:
             if 200 <= _response.status_code < 300:
-                return AsyncHttpResponse(response=_response, data=None)
+                _data = typing.cast(
+                    GooglePayMerchantCertificates,
+                    parse_obj_as(
+                        type_=GooglePayMerchantCertificates,  # type: ignore
+                        object_=_response.json(),
+                    ),
+                )
+                return AsyncHttpResponse(response=_response, data=_data)
             if _response.status_code == 401:
                 raise UnauthorizedError(
                     headers=dict(_response.headers),
@@ -481,6 +521,28 @@ class AsyncRawCertificatesClient:
                         typing.Any,
                         parse_obj_as(
                             type_=typing.Any,  # type: ignore
+                            object_=_response.json(),
+                        ),
+                    ),
+                )
+            if _response.status_code == 409:
+                raise ConflictError(
+                    headers=dict(_response.headers),
+                    body=typing.cast(
+                        ProblemDetails,
+                        parse_obj_as(
+                            type_=ProblemDetails,  # type: ignore
+                            object_=_response.json(),
+                        ),
+                    ),
+                )
+            if _response.status_code == 422:
+                raise UnprocessableEntityError(
+                    headers=dict(_response.headers),
+                    body=typing.cast(
+                        ProblemDetails,
+                        parse_obj_as(
+                            type_=ProblemDetails,  # type: ignore
                             object_=_response.json(),
                         ),
                     ),

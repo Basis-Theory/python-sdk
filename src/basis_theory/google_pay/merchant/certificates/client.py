@@ -60,7 +60,9 @@ class CertificatesClient:
         _response = self._raw_client.get(merchant_id, id, request_options=request_options)
         return _response.data
 
-    def delete(self, merchant_id: str, id: str, *, request_options: typing.Optional[RequestOptions] = None) -> None:
+    def delete(
+        self, merchant_id: str, id: str, *, request_options: typing.Optional[RequestOptions] = None
+    ) -> GooglePayMerchantCertificates:
         """
         Parameters
         ----------
@@ -73,7 +75,8 @@ class CertificatesClient:
 
         Returns
         -------
-        None
+        GooglePayMerchantCertificates
+            Success
 
         Examples
         --------
@@ -196,7 +199,7 @@ class AsyncCertificatesClient:
 
     async def delete(
         self, merchant_id: str, id: str, *, request_options: typing.Optional[RequestOptions] = None
-    ) -> None:
+    ) -> GooglePayMerchantCertificates:
         """
         Parameters
         ----------
@@ -209,7 +212,8 @@ class AsyncCertificatesClient:
 
         Returns
         -------
-        None
+        GooglePayMerchantCertificates
+            Success
 
         Examples
         --------
