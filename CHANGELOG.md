@@ -1,3 +1,11 @@
+# [8.2.0](https://github.com/Basis-Theory/python-sdk/compare/v8.1.1...v8.2.0) (2026-12-16)
+
+
+### Features
+
+* **ENG-15070:** fix Apple Pay and Google Pay response mismatches ([#159](https://github.com/Basis-Theory/python-sdk/issues/159)) ([3574fb9](https://github.com/Basis-Theory/python-sdk/commit/3574fb962aef9a09cf2755552675181d220ddb50))
+* **ENG-15089:** expose decryption_failed on token extras in Python SDK ([#155](https://github.com/Basis-Theory/python-sdk/issues/155)) ([058fb16](https://github.com/Basis-Theory/python-sdk/commit/058fb16106ba271054b75e8b7579229cccf22029)), closes [#154](https://github.com/Basis-Theory/python-sdk/issues/154)
+
 ## [8.1.1](https://github.com/Basis-Theory/python-sdk/compare/v8.1.0...v8.1.1) (2026-11-19)
 
 
