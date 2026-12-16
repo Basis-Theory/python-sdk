@@ -28,7 +28,12 @@ if typing.TYPE_CHECKING:
     from .apple_pay_delete_token_response import ApplePayDeleteTokenResponse
     from .apple_pay_domain_registration_response import ApplePayDomainRegistrationResponse
     from .apple_pay_merchant import ApplePayMerchant
+    from .apple_pay_merchant_apple_pay_merchant_list_response import ApplePayMerchantApplePayMerchantListResponse
     from .apple_pay_merchant_certificates import ApplePayMerchantCertificates
+    from .apple_pay_merchant_certificates_apple_pay_merchant_list_response import (
+        ApplePayMerchantCertificatesApplePayMerchantListResponse,
+    )
+    from .apple_pay_merchant_list_pagination import ApplePayMerchantListPagination
     from .apple_pay_method_token import ApplePayMethodToken
     from .apple_pay_token import ApplePayToken
     from .application import Application
@@ -274,7 +279,10 @@ _dynamic_imports: typing.Dict[str, str] = {
     "ApplePayDeleteTokenResponse": ".apple_pay_delete_token_response",
     "ApplePayDomainRegistrationResponse": ".apple_pay_domain_registration_response",
     "ApplePayMerchant": ".apple_pay_merchant",
+    "ApplePayMerchantApplePayMerchantListResponse": ".apple_pay_merchant_apple_pay_merchant_list_response",
     "ApplePayMerchantCertificates": ".apple_pay_merchant_certificates",
+    "ApplePayMerchantCertificatesApplePayMerchantListResponse": ".apple_pay_merchant_certificates_apple_pay_merchant_list_response",
+    "ApplePayMerchantListPagination": ".apple_pay_merchant_list_pagination",
     "ApplePayMethodToken": ".apple_pay_method_token",
     "ApplePayToken": ".apple_pay_token",
     "Application": ".application",
@@ -542,7 +550,10 @@ __all__ = [
     "ApplePayDeleteTokenResponse",
     "ApplePayDomainRegistrationResponse",
     "ApplePayMerchant",
+    "ApplePayMerchantApplePayMerchantListResponse",
     "ApplePayMerchantCertificates",
+    "ApplePayMerchantCertificatesApplePayMerchantListResponse",
+    "ApplePayMerchantListPagination",
     "ApplePayMethodToken",
     "ApplePayToken",
     "Application",

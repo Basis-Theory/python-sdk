@@ -33,7 +33,7 @@ class SessionClient:
         domain: typing.Optional[str] = OMIT,
         merchant_registration_id: typing.Optional[str] = OMIT,
         request_options: typing.Optional[RequestOptions] = None,
-    ) -> str:
+    ) -> typing.Dict[str, typing.Any]:
         """
         Parameters
         ----------
@@ -50,7 +50,7 @@ class SessionClient:
 
         Returns
         -------
-        str
+        typing.Dict[str, typing.Any]
             Success
 
         Examples
@@ -96,7 +96,7 @@ class AsyncSessionClient:
         domain: typing.Optional[str] = OMIT,
         merchant_registration_id: typing.Optional[str] = OMIT,
         request_options: typing.Optional[RequestOptions] = None,
-    ) -> str:
+    ) -> typing.Dict[str, typing.Any]:
         """
         Parameters
         ----------
@@ -113,7 +113,7 @@ class AsyncSessionClient:
 
         Returns
         -------
-        str
+        typing.Dict[str, typing.Any]
             Success
 
         Examples

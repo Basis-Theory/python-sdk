@@ -5,8 +5,10 @@ from __future__ import annotations
 import typing
 
 from ...core.client_wrapper import AsyncClientWrapper, SyncClientWrapper
+from ...core.pagination import AsyncPager, SyncPager
 from ...core.request_options import RequestOptions
 from ...types.apple_pay_merchant import ApplePayMerchant
+from ...types.apple_pay_merchant_apple_pay_merchant_list_response import ApplePayMerchantApplePayMerchantListResponse
 from .raw_client import AsyncRawMerchantClient, RawMerchantClient
 
 if typing.TYPE_CHECKING:
@@ -61,7 +63,7 @@ class MerchantClient:
         _response = self._raw_client.get(id, request_options=request_options)
         return _response.data
 
-    def delete(self, id: str, *, request_options: typing.Optional[RequestOptions] = None) -> None:
+    def delete(self, id: str, *, request_options: typing.Optional[RequestOptions] = None) -> ApplePayMerchant:
         """
         Parameters
         ----------
@@ -72,7 +74,8 @@ class MerchantClient:
 
         Returns
         -------
-        None
+        ApplePayMerchant
+            Success
 
         Examples
         --------
@@ -88,6 +91,48 @@ class MerchantClient:
         """
         _response = self._raw_client.delete(id, request_options=request_options)
         return _response.data
+
+    def list(
+        self,
+        *,
+        start: typing.Optional[str] = None,
+        size: typing.Optional[int] = None,
+        request_options: typing.Optional[RequestOptions] = None,
+    ) -> SyncPager[ApplePayMerchant, ApplePayMerchantApplePayMerchantListResponse]:
+        """
+        Parameters
+        ----------
+        start : typing.Optional[str]
+
+        size : typing.Optional[int]
+
+        request_options : typing.Optional[RequestOptions]
+            Request-specific configuration.
+
+        Returns
+        -------
+        SyncPager[ApplePayMerchant, ApplePayMerchantApplePayMerchantListResponse]
+            Success
+
+        Examples
+        --------
+        from basis_theory import BasisTheory
+
+        client = BasisTheory(
+            correlation_id="YOUR_CORRELATION_ID",
+            api_key="YOUR_API_KEY",
+        )
+        response = client.apple_pay.merchant.list(
+            start="start",
+            size=1,
+        )
+        for item in response:
+            yield item
+        # alternatively, you can paginate page-by-page
+        for page in response.iter_pages():
+            yield page
+        """
+        return self._raw_client.list(start=start, size=size, request_options=request_options)
 
     def create(
         self,
@@ -184,7 +229,7 @@ class AsyncMerchantClient:
         _response = await self._raw_client.get(id, request_options=request_options)
         return _response.data
 
-    async def delete(self, id: str, *, request_options: typing.Optional[RequestOptions] = None) -> None:
+    async def delete(self, id: str, *, request_options: typing.Optional[RequestOptions] = None) -> ApplePayMerchant:
         """
         Parameters
         ----------
@@ -195,7 +240,8 @@ class AsyncMerchantClient:
 
         Returns
         -------
-        None
+        ApplePayMerchant
+            Success
 
         Examples
         --------
@@ -219,6 +265,57 @@ class AsyncMerchantClient:
         """
         _response = await self._raw_client.delete(id, request_options=request_options)
         return _response.data
+
+    async def list(
+        self,
+        *,
+        start: typing.Optional[str] = None,
+        size: typing.Optional[int] = None,
+        request_options: typing.Optional[RequestOptions] = None,
+    ) -> AsyncPager[ApplePayMerchant, ApplePayMerchantApplePayMerchantListResponse]:
+        """
+        Parameters
+        ----------
+        start : typing.Optional[str]
+
+        size : typing.Optional[int]
+
+        request_options : typing.Optional[RequestOptions]
+            Request-specific configuration.
+
+        Returns
+        -------
+        AsyncPager[ApplePayMerchant, ApplePayMerchantApplePayMerchantListResponse]
+            Success
+
+        Examples
+        --------
+        import asyncio
+
+        from basis_theory import AsyncBasisTheory
+
+        client = AsyncBasisTheory(
+            correlation_id="YOUR_CORRELATION_ID",
+            api_key="YOUR_API_KEY",
+        )
+
+
+        async def main() -> None:
+            response = await client.apple_pay.merchant.list(
+                start="start",
+                size=1,
+            )
+            async for item in response:
+                yield item
+
+            # alternatively, you can paginate page-by-page
+            async for page in response.iter_pages():
+                yield page
+
+
+        asyncio.run(main())
+        """
+        return await self._raw_client.list(start=start, size=size, request_options=request_options)
 
     async def create(
         self,
