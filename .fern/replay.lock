@@ -90,19 +90,25 @@ generations:
     cli_version: unknown
     generator_versions:
       fernapi/fern-python-sdk: 5.12.11
-current_generation: 1e27c4be890e60f7b5fd69a18a2316dc38f97cb0
+  - commit_sha: 039d4699c616ff4b04faf21de646e60e1c0c0784
+    tree_hash: 702547c17c8a24b6c4fd68214b6bf453238d7309
+    timestamp: 2026-12-22T23:10:45.413Z
+    cli_version: unknown
+    generator_versions:
+      fernapi/fern-python-sdk: 5.12.11
+current_generation: 039d4699c616ff4b04faf21de646e60e1c0c0784
 patches:
   - id: patch-d1f3f0bc
-    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
+    content_hash: sha256:5969e1c52ea85eb0bed22ab0ab88d672d6867003248ecbc1d33ad93e21d7a6cc
     original_commit: d1f3f0bcff05acf4cb03b80acb6a5fb30fb49842
     original_message: "chore(release): 5.10.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 1e27c4be890e60f7b5fd69a18a2316dc38f97cb0
+    base_generation: 039d4699c616ff4b04faf21de646e60e1c0c0784
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..3bcb57f 100644
+      index 10fa85a..588b199 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -110,7 +116,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.1"
+      +version = "8.2.0"
        description = ""
        readme = "README.md"
        authors = []
@@ -122,7 +128,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.1"
+        version = "8.2.0"
         description = ""
         readme = "README.md"
         authors = []
@@ -215,16 +221,16 @@ patches:
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
   - id: patch-757de01e
-    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
+    content_hash: sha256:5969e1c52ea85eb0bed22ab0ab88d672d6867003248ecbc1d33ad93e21d7a6cc
     original_commit: 757de01e71ac74b7ff88941ade1fbdd6566148ad
     original_message: "chore(release): 6.0.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 1e27c4be890e60f7b5fd69a18a2316dc38f97cb0
+    base_generation: 039d4699c616ff4b04faf21de646e60e1c0c0784
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..3bcb57f 100644
+      index 10fa85a..588b199 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -232,7 +238,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.1"
+      +version = "8.2.0"
        description = ""
        readme = "README.md"
        authors = []
@@ -244,7 +250,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.1"
+        version = "8.2.0"
         description = ""
         readme = "README.md"
         authors = []
@@ -337,16 +343,16 @@ patches:
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
   - id: patch-adf7dc21
-    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
+    content_hash: sha256:5969e1c52ea85eb0bed22ab0ab88d672d6867003248ecbc1d33ad93e21d7a6cc
     original_commit: adf7dc21d734d0ca905cbc3905af0fa7568ccb36
     original_message: "chore(release): 6.0.1 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 1e27c4be890e60f7b5fd69a18a2316dc38f97cb0
+    base_generation: 039d4699c616ff4b04faf21de646e60e1c0c0784
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..3bcb57f 100644
+      index 10fa85a..588b199 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -354,7 +360,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.1"
+      +version = "8.2.0"
        description = ""
        readme = "README.md"
        authors = []
@@ -366,7 +372,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.1"
+        version = "8.2.0"
         description = ""
         readme = "README.md"
         authors = []
@@ -459,16 +465,16 @@ patches:
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
   - id: patch-623d1c20
-    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
+    content_hash: sha256:5969e1c52ea85eb0bed22ab0ab88d672d6867003248ecbc1d33ad93e21d7a6cc
     original_commit: 623d1c209c9d817ee710d8060d1244c0bc9fe55b
     original_message: "chore(release): 7.0.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 1e27c4be890e60f7b5fd69a18a2316dc38f97cb0
+    base_generation: 039d4699c616ff4b04faf21de646e60e1c0c0784
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..3bcb57f 100644
+      index 10fa85a..588b199 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -476,7 +482,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.1"
+      +version = "8.2.0"
        description = ""
        readme = "README.md"
        authors = []
@@ -488,7 +494,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.1"
+        version = "8.2.0"
         description = ""
         readme = "README.md"
         authors = []
@@ -581,16 +587,16 @@ patches:
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
   - id: patch-0b3a32f8
-    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
+    content_hash: sha256:5969e1c52ea85eb0bed22ab0ab88d672d6867003248ecbc1d33ad93e21d7a6cc
     original_commit: 0b3a32f8ee2244535e1b03fbd84b7aa70ab0ccd7
     original_message: "chore(release): 7.1.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 1e27c4be890e60f7b5fd69a18a2316dc38f97cb0
+    base_generation: 039d4699c616ff4b04faf21de646e60e1c0c0784
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..3bcb57f 100644
+      index 10fa85a..588b199 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -598,7 +604,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.1"
+      +version = "8.2.0"
        description = ""
        readme = "README.md"
        authors = []
@@ -610,7 +616,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.1"
+        version = "8.2.0"
         description = ""
         readme = "README.md"
         authors = []
@@ -703,16 +709,16 @@ patches:
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
   - id: patch-2ba0975a
-    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
+    content_hash: sha256:5969e1c52ea85eb0bed22ab0ab88d672d6867003248ecbc1d33ad93e21d7a6cc
     original_commit: 2ba0975a1c5027d546938c70cd5d6e4630e10dd5
     original_message: "chore(release): 7.2.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 1e27c4be890e60f7b5fd69a18a2316dc38f97cb0
+    base_generation: 039d4699c616ff4b04faf21de646e60e1c0c0784
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..3bcb57f 100644
+      index 10fa85a..588b199 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -720,7 +726,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.1"
+      +version = "8.2.0"
        description = ""
        readme = "README.md"
        authors = []
@@ -732,7 +738,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.1"
+        version = "8.2.0"
         description = ""
         readme = "README.md"
         authors = []
@@ -825,16 +831,16 @@ patches:
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
   - id: patch-8b19702f
-    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
+    content_hash: sha256:5969e1c52ea85eb0bed22ab0ab88d672d6867003248ecbc1d33ad93e21d7a6cc
     original_commit: 8b19702f718dcfafe0e80dcfd49fd7e495b5f19d
     original_message: "chore(release): 7.3.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 1e27c4be890e60f7b5fd69a18a2316dc38f97cb0
+    base_generation: 039d4699c616ff4b04faf21de646e60e1c0c0784
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..3bcb57f 100644
+      index 10fa85a..588b199 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -842,7 +848,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.1"
+      +version = "8.2.0"
        description = ""
        readme = "README.md"
        authors = []
@@ -854,7 +860,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.1"
+        version = "8.2.0"
         description = ""
         readme = "README.md"
         authors = []
@@ -947,16 +953,16 @@ patches:
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
   - id: patch-62298eba
-    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
+    content_hash: sha256:5969e1c52ea85eb0bed22ab0ab88d672d6867003248ecbc1d33ad93e21d7a6cc
     original_commit: 62298ebaf9b93556380560709403f91c0cdffe93
     original_message: "chore(release): 7.4.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 1e27c4be890e60f7b5fd69a18a2316dc38f97cb0
+    base_generation: 039d4699c616ff4b04faf21de646e60e1c0c0784
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..3bcb57f 100644
+      index 10fa85a..588b199 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -964,7 +970,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.1"
+      +version = "8.2.0"
        description = ""
        readme = "README.md"
        authors = []
@@ -976,7 +982,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.1"
+        version = "8.2.0"
         description = ""
         readme = "README.md"
         authors = []
@@ -1069,16 +1075,16 @@ patches:
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
   - id: patch-4c2684f6
-    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
+    content_hash: sha256:5969e1c52ea85eb0bed22ab0ab88d672d6867003248ecbc1d33ad93e21d7a6cc
     original_commit: 4c2684f62532474a4a31051767986b6f995944ac
     original_message: "chore(release): 8.0.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 1e27c4be890e60f7b5fd69a18a2316dc38f97cb0
+    base_generation: 039d4699c616ff4b04faf21de646e60e1c0c0784
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..3bcb57f 100644
+      index 10fa85a..588b199 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -1086,7 +1092,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.1"
+      +version = "8.2.0"
        description = ""
        readme = "README.md"
        authors = []
@@ -1098,7 +1104,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.1"
+        version = "8.2.0"
         description = ""
         readme = "README.md"
         authors = []
@@ -1191,16 +1197,16 @@ patches:
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
   - id: patch-0d6aa708
-    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
+    content_hash: sha256:5969e1c52ea85eb0bed22ab0ab88d672d6867003248ecbc1d33ad93e21d7a6cc
     original_commit: 0d6aa708022b1a7485fcd1e09a4255f12729d485
     original_message: "chore(release): 8.1.0 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 1e27c4be890e60f7b5fd69a18a2316dc38f97cb0
+    base_generation: 039d4699c616ff4b04faf21de646e60e1c0c0784
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..3bcb57f 100644
+      index 10fa85a..588b199 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -1208,7 +1214,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.1"
+      +version = "8.2.0"
        description = ""
        readme = "README.md"
        authors = []
@@ -1220,7 +1226,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.1"
+        version = "8.2.0"
         description = ""
         readme = "README.md"
         authors = []
@@ -1317,7 +1323,7 @@ patches:
     original_commit: b4c0ad56527810963a02ad5c4b08c994433349e5
     original_message: "docs(ENG-13022): explain network token delete conflicts (#154)"
     original_author: Enrique Diaz Delgado <39757384+quique280@users.noreply.github.com>
-    base_generation: 1e27c4be890e60f7b5fd69a18a2316dc38f97cb0
+    base_generation: 039d4699c616ff4b04faf21de646e60e1c0c0784
     files:
       - README.md
     patch_content: |
@@ -1614,16 +1620,16 @@ patches:
 
     user_owned: true
   - id: patch-4737f042
-    content_hash: sha256:90ff110127d5345f798526f6b4abd5847ddc4cacae0dbb7bed15250dc117b33f
+    content_hash: sha256:5969e1c52ea85eb0bed22ab0ab88d672d6867003248ecbc1d33ad93e21d7a6cc
     original_commit: 4737f042eff70a86e5457c2e22ea0e1e615aab8f
     original_message: "chore(release): 8.1.1 [skip ci]"
     original_author: semantic-release-bot <semantic-release-bot@martynus.net>
-    base_generation: 1e27c4be890e60f7b5fd69a18a2316dc38f97cb0
+    base_generation: 039d4699c616ff4b04faf21de646e60e1c0c0784
     files:
       - pyproject.toml
     patch_content: |
       diff --git a/pyproject.toml b/pyproject.toml
-      index 10fa85a..3bcb57f 100644
+      index 10fa85a..588b199 100644
       --- a/pyproject.toml
       +++ b/pyproject.toml
       @@ -4,7 +4,7 @@ dynamic = ["version"]
@@ -1631,7 +1637,7 @@ patches:
        [tool.poetry]
        name = "BasisTheoryClient"
       -version = "0.0.1"
-      +version = "8.1.1"
+      +version = "8.2.0"
        description = ""
        readme = "README.md"
        authors = []
@@ -1643,7 +1649,7 @@ patches:
 
         [tool.poetry]
         name = "BasisTheoryClient"
-        version = "8.1.1"
+        version = "8.2.0"
         description = ""
         readme = "README.md"
         authors = []
@@ -1735,3 +1741,124 @@ patches:
         [tool.poetry.extras]
         aiohttp=["aiohttp", "httpx-aiohttp"]
     user_owned: true
+  - id: patch-7cf21a0b
+    content_hash: sha256:5969e1c52ea85eb0bed22ab0ab88d672d6867003248ecbc1d33ad93e21d7a6cc
+    original_commit: 7cf21a0b5237096f0e3e5e2a046e3588605850a2
+    original_message: "chore(release): 8.2.0 [skip ci]"
+    original_author: semantic-release-bot <semantic-release-bot@martynus.net>
+    base_generation: 039d4699c616ff4b04faf21de646e60e1c0c0784
+    files:
+      - pyproject.toml
+    patch_content: |
+      diff --git a/pyproject.toml b/pyproject.toml
+      index 10fa85a..588b199 100644
+      --- a/pyproject.toml
+      +++ b/pyproject.toml
+      @@ -4,7 +4,7 @@ dynamic = ["version"]
+       
+       [tool.poetry]
+       name = "BasisTheoryClient"
+      -version = "0.0.1"
+      +version = "8.2.0"
+       description = ""
+       readme = "README.md"
+       authors = []
+    theirs_snapshot:
+      pyproject.toml: |
+        [project]
+        name = "BasisTheoryClient"
+        dynamic = ["version"]
+
+        [tool.poetry]
+        name = "BasisTheoryClient"
+        version = "8.2.0"
+        description = ""
+        readme = "README.md"
+        authors = []
+        keywords = []
+        license = "Apache-2.0"
+        classifiers = [
+            "Intended Audience :: Developers",
+            "Programming Language :: Python",
+            "Programming Language :: Python :: 3",
+            "Programming Language :: Python :: 3.10",
+            "Programming Language :: Python :: 3.11",
+            "Programming Language :: Python :: 3.12",
+            "Programming Language :: Python :: 3.13",
+            "Programming Language :: Python :: 3.14",
+            "Programming Language :: Python :: 3.15",
+            "Operating System :: OS Independent",
+            "Operating System :: POSIX",
+            "Operating System :: MacOS",
+            "Operating System :: POSIX :: Linux",
+            "Operating System :: Microsoft :: Windows",
+            "Topic :: Software Development :: Libraries :: Python Modules",
+            "Typing :: Typed",
+            "License :: OSI Approved :: Apache Software License"
+        ]
+        packages = [
+            { include = "basis_theory", from = "src"}
+        ]
+
+        [tool.poetry.urls]
+        Repository = 'https://github.com/Basis-Theory/python-sdk'
+
+        [tool.poetry.dependencies]
+        python = "^3.10"
+        aiohttp = { version = ">=3.13.4,<4", optional = true, python = ">=3.9"}
+        httpx = ">=0.21.2"
+        httpx-aiohttp = { version = "0.1.8", optional = true, python = ">=3.9"}
+        pydantic = ">= 1.9.2"
+        pydantic-core = ">=2.18.2,<3.0.0"
+        typing_extensions = ">= 4.0.0"
+
+        [tool.poetry.group.dev.dependencies]
+        mypy = "==1.13.0"
+        pytest = "^9.0.3"
+        pytest-asyncio = "^1.0.0"
+        pytest-xdist = "^3.6.1"
+        python-dateutil = "^2.9.0"
+        types-python-dateutil = "^2.9.0.20240316"
+        urllib3 = ">=2.6.3,<3.0.0"
+        ruff = "==0.11.5"
+
+        [tool.pytest.ini_options]
+        testpaths = [ "tests" ]
+        asyncio_mode = "auto"
+        markers = [
+            "aiohttp: tests that require httpx_aiohttp to be installed",
+        ]
+
+        [tool.mypy]
+        plugins = ["pydantic.mypy"]
+
+        [tool.ruff]
+        line-length = 120
+
+        [tool.ruff.lint]
+        select = [
+            "E",  # pycodestyle errors
+            "F",  # pyflakes
+            "I",  # isort
+        ]
+        ignore = [
+            "E402",  # Module level import not at top of file
+            "E501",  # Line too long
+            "E711",  # Comparison to `None` should be `cond is not None`
+            "E712",  # Avoid equality comparisons to `True`; use `if ...:` checks
+            "E721",  # Use `is` and `is not` for type comparisons, or `isinstance()` for insinstance checks
+            "E722",  # Do not use bare `except`
+            "E731",  # Do not assign a `lambda` expression, use a `def`
+            "F821",  # Undefined name
+            "F841"   # Local variable ... is assigned to but never used
+        ]
+
+        [tool.ruff.lint.isort]
+        section-order = ["future", "standard-library", "third-party", "first-party"]
+
+        [build-system]
+        requires = ["poetry-core"]
+        build-backend = "poetry.core.masonry.api"
+
+        [tool.poetry.extras]
+        aiohttp=["aiohttp", "httpx-aiohttp"]
