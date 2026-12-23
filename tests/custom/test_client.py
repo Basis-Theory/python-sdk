@@ -4,7 +4,7 @@ import uuid
 
 import pytest
 
-from basis_theory import BasisTheory, NotFoundError, UnprocessableEntityError
+from basis_theory import BasisTheory, ConflictError, NotFoundError, UnprocessableEntityError
 
 
 def safe_delete(delete_fn, resource_id):
@@ -463,14 +463,40 @@ def test_should_deduplicate_token(cleanup) -> None:
     duplicate = create_deduplicated_token()
     assert duplicate.id == token.id
 
-def test_should_support_idempotency_header() -> None:
-    client = new_private_client()
+def test_should_support_idempotency_header(cleanup) -> None:
+    # The SDK retries all 409s by default, which can hide the original conflict reason.
+    client = BasisTheory(
+        api_key=os.getenv('BT_PVT_API_KEY'),
+        base_url=os.getenv('BT_API_URL'),
+        max_retries=0,
+    )
     idempotency_key = str(uuid.uuid4())
+    card_number = '6011000990139424'
+    changed_card_number = '4242424242424242'
 
-    firstTokenId = create_token('6011000990139424', client, idempotency_key)
-    secondTokenId = create_token('4242424242424242', client, idempotency_key)
+    token_id = create_token(card_number, client, idempotency_key)
+    cleanup(client.tokens.delete, token_id)
 
-    assert firstTokenId == secondTokenId
+    for attempt in range(3):
+        try:
+            replay_id = create_token(card_number, client, idempotency_key)
+            break
+        except ConflictError as error:
+            if error.body.title != "Idempotency Key Conflict" or attempt == 2:
+                raise
+            time.sleep(0.5 * 2**attempt)
+
+    if replay_id != token_id:
+        cleanup(client.tokens.delete, replay_id)
+    assert replay_id == token_id
+
+    with pytest.raises(ConflictError) as conflict:
+        unexpected_id = create_token(changed_card_number, client, idempotency_key)
+        if unexpected_id != token_id:
+            cleanup(client.tokens.delete, unexpected_id)
+
+    assert conflict.value.status_code == 409
+    assert conflict.value.body.title == "Idempotency Key Reuse"
 
 def test_should_support_correlation_id_header() -> None:
     client = BasisTheory(
