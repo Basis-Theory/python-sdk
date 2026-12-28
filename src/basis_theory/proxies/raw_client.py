@@ -187,6 +187,7 @@ class RawProxiesClient:
         unauthenticated_ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         disable_detokenization : typing.Optional[bool]
+            When true, expressions in the request body and request headers are forwarded as literal text. When omitted, defaults to true if require_auth is false, and to false otherwise.
 
         idempotency_key : typing.Optional[str]
 
@@ -410,6 +411,7 @@ class RawProxiesClient:
         unauthenticated_ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         disable_detokenization : typing.Optional[bool]
+            When true, expressions in the request body and request headers are forwarded as literal text. When omitted, a Proxy that changes to require_auth false gets true, a Proxy that already has require_auth false keeps its current value, and any other Proxy gets false.
 
         idempotency_key : typing.Optional[str]
 
@@ -630,6 +632,7 @@ class RawProxiesClient:
         unauthenticated_ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         disable_detokenization : typing.Optional[bool]
+            When true, expressions in the request body and request headers are forwarded as literal text. When omitted, a Proxy that changes to require_auth false gets true; otherwise the current value is kept.
 
         idempotency_key : typing.Optional[str]
 
@@ -988,6 +991,7 @@ class AsyncRawProxiesClient:
         unauthenticated_ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         disable_detokenization : typing.Optional[bool]
+            When true, expressions in the request body and request headers are forwarded as literal text. When omitted, defaults to true if require_auth is false, and to false otherwise.
 
         idempotency_key : typing.Optional[str]
 
@@ -1213,6 +1217,7 @@ class AsyncRawProxiesClient:
         unauthenticated_ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         disable_detokenization : typing.Optional[bool]
+            When true, expressions in the request body and request headers are forwarded as literal text. When omitted, a Proxy that changes to require_auth false gets true, a Proxy that already has require_auth false keeps its current value, and any other Proxy gets false.
 
         idempotency_key : typing.Optional[str]
 
@@ -1435,6 +1440,7 @@ class AsyncRawProxiesClient:
         unauthenticated_ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         disable_detokenization : typing.Optional[bool]
+            When true, expressions in the request body and request headers are forwarded as literal text. When omitted, a Proxy that changes to require_auth false gets true; otherwise the current value is kept.
 
         idempotency_key : typing.Optional[str]
 
