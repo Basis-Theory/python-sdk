@@ -5,6 +5,7 @@ import typing
 
 import pydantic
 from ..core.pydantic_utilities import IS_PYDANTIC_V2, UniversalBaseModel
+from .ip_allowlist_entry import IpAllowlistEntry
 from .proxy_transform import ProxyTransform
 from .requested_proxy import RequestedProxy
 
@@ -19,6 +20,7 @@ class Proxy(UniversalBaseModel):
     request_reactor_id: typing.Optional[str] = None
     response_reactor_id: typing.Optional[str] = None
     require_auth: typing.Optional[bool] = None
+    unauthenticated_ip_allowlist: typing.Optional[typing.List[IpAllowlistEntry]] = None
     request_transform: typing.Optional[ProxyTransform] = None
     response_transform: typing.Optional[ProxyTransform] = None
     request_transforms: typing.Optional[typing.List[ProxyTransform]] = None

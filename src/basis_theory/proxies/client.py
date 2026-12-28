@@ -6,6 +6,7 @@ from ..core.client_wrapper import AsyncClientWrapper, SyncClientWrapper
 from ..core.pagination import AsyncPager, SyncPager
 from ..core.request_options import RequestOptions
 from ..types.application import Application
+from ..types.ip_allowlist_entry import IpAllowlistEntry
 from ..types.proxy import Proxy
 from ..types.proxy_paginated_list import ProxyPaginatedList
 from ..types.proxy_transform import ProxyTransform
@@ -100,6 +101,7 @@ class ProxiesClient:
         application: typing.Optional[Application] = OMIT,
         configuration: typing.Optional[typing.Dict[str, typing.Optional[str]]] = OMIT,
         require_auth: typing.Optional[bool] = OMIT,
+        unauthenticated_ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         disable_detokenization: typing.Optional[bool] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
@@ -128,6 +130,8 @@ class ProxiesClient:
         configuration : typing.Optional[typing.Dict[str, typing.Optional[str]]]
 
         require_auth : typing.Optional[bool]
+
+        unauthenticated_ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         disable_detokenization : typing.Optional[bool]
 
@@ -166,6 +170,7 @@ class ProxiesClient:
             application=application,
             configuration=configuration,
             require_auth=require_auth,
+            unauthenticated_ip_allowlist=unauthenticated_ip_allowlist,
             disable_detokenization=disable_detokenization,
             idempotency_key=idempotency_key,
             request_options=request_options,
@@ -216,6 +221,7 @@ class ProxiesClient:
         application: typing.Optional[Application] = OMIT,
         configuration: typing.Optional[typing.Dict[str, typing.Optional[str]]] = OMIT,
         require_auth: typing.Optional[bool] = OMIT,
+        unauthenticated_ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         disable_detokenization: typing.Optional[bool] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
@@ -246,6 +252,8 @@ class ProxiesClient:
         configuration : typing.Optional[typing.Dict[str, typing.Optional[str]]]
 
         require_auth : typing.Optional[bool]
+
+        unauthenticated_ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         disable_detokenization : typing.Optional[bool]
 
@@ -286,6 +294,7 @@ class ProxiesClient:
             application=application,
             configuration=configuration,
             require_auth=require_auth,
+            unauthenticated_ip_allowlist=unauthenticated_ip_allowlist,
             disable_detokenization=disable_detokenization,
             idempotency_key=idempotency_key,
             request_options=request_options,
@@ -333,6 +342,7 @@ class ProxiesClient:
         application: typing.Optional[Application] = OMIT,
         configuration: typing.Optional[typing.Dict[str, typing.Optional[str]]] = OMIT,
         require_auth: typing.Optional[bool] = OMIT,
+        unauthenticated_ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         disable_detokenization: typing.Optional[bool] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
@@ -359,6 +369,8 @@ class ProxiesClient:
         configuration : typing.Optional[typing.Dict[str, typing.Optional[str]]]
 
         require_auth : typing.Optional[bool]
+
+        unauthenticated_ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         disable_detokenization : typing.Optional[bool]
 
@@ -394,6 +406,7 @@ class ProxiesClient:
             application=application,
             configuration=configuration,
             require_auth=require_auth,
+            unauthenticated_ip_allowlist=unauthenticated_ip_allowlist,
             disable_detokenization=disable_detokenization,
             idempotency_key=idempotency_key,
             request_options=request_options,
@@ -537,6 +550,7 @@ class AsyncProxiesClient:
         application: typing.Optional[Application] = OMIT,
         configuration: typing.Optional[typing.Dict[str, typing.Optional[str]]] = OMIT,
         require_auth: typing.Optional[bool] = OMIT,
+        unauthenticated_ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         disable_detokenization: typing.Optional[bool] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
@@ -565,6 +579,8 @@ class AsyncProxiesClient:
         configuration : typing.Optional[typing.Dict[str, typing.Optional[str]]]
 
         require_auth : typing.Optional[bool]
+
+        unauthenticated_ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         disable_detokenization : typing.Optional[bool]
 
@@ -611,6 +627,7 @@ class AsyncProxiesClient:
             application=application,
             configuration=configuration,
             require_auth=require_auth,
+            unauthenticated_ip_allowlist=unauthenticated_ip_allowlist,
             disable_detokenization=disable_detokenization,
             idempotency_key=idempotency_key,
             request_options=request_options,
@@ -669,6 +686,7 @@ class AsyncProxiesClient:
         application: typing.Optional[Application] = OMIT,
         configuration: typing.Optional[typing.Dict[str, typing.Optional[str]]] = OMIT,
         require_auth: typing.Optional[bool] = OMIT,
+        unauthenticated_ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         disable_detokenization: typing.Optional[bool] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
@@ -699,6 +717,8 @@ class AsyncProxiesClient:
         configuration : typing.Optional[typing.Dict[str, typing.Optional[str]]]
 
         require_auth : typing.Optional[bool]
+
+        unauthenticated_ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         disable_detokenization : typing.Optional[bool]
 
@@ -747,6 +767,7 @@ class AsyncProxiesClient:
             application=application,
             configuration=configuration,
             require_auth=require_auth,
+            unauthenticated_ip_allowlist=unauthenticated_ip_allowlist,
             disable_detokenization=disable_detokenization,
             idempotency_key=idempotency_key,
             request_options=request_options,
@@ -802,6 +823,7 @@ class AsyncProxiesClient:
         application: typing.Optional[Application] = OMIT,
         configuration: typing.Optional[typing.Dict[str, typing.Optional[str]]] = OMIT,
         require_auth: typing.Optional[bool] = OMIT,
+        unauthenticated_ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         disable_detokenization: typing.Optional[bool] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
@@ -828,6 +850,8 @@ class AsyncProxiesClient:
         configuration : typing.Optional[typing.Dict[str, typing.Optional[str]]]
 
         require_auth : typing.Optional[bool]
+
+        unauthenticated_ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         disable_detokenization : typing.Optional[bool]
 
@@ -871,6 +895,7 @@ class AsyncProxiesClient:
             application=application,
             configuration=configuration,
             require_auth=require_auth,
+            unauthenticated_ip_allowlist=unauthenticated_ip_allowlist,
             disable_detokenization=disable_detokenization,
             idempotency_key=idempotency_key,
             request_options=request_options,

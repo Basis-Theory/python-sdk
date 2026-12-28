@@ -130,6 +130,7 @@ if typing.TYPE_CHECKING:
     from .instruction_status import InstructionStatus
     from .instruction_type import InstructionType
     from .intermediate_signing_key import IntermediateSigningKey
+    from .ip_allowlist_entry import IpAllowlistEntry
     from .log import Log
     from .log_entity_type import LogEntityType
     from .log_paginated_list import LogPaginatedList
@@ -379,6 +380,7 @@ _dynamic_imports: typing.Dict[str, str] = {
     "InstructionStatus": ".instruction_status",
     "InstructionType": ".instruction_type",
     "IntermediateSigningKey": ".intermediate_signing_key",
+    "IpAllowlistEntry": ".ip_allowlist_entry",
     "Log": ".log",
     "LogEntityType": ".log_entity_type",
     "LogPaginatedList": ".log_paginated_list",
@@ -650,6 +652,7 @@ __all__ = [
     "InstructionStatus",
     "InstructionType",
     "IntermediateSigningKey",
+    "IpAllowlistEntry",
     "Log",
     "LogEntityType",
     "LogPaginatedList",

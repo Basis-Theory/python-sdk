@@ -8,6 +8,7 @@ from ..core.request_options import RequestOptions
 from ..types.access_rule import AccessRule
 from ..types.application import Application
 from ..types.application_paginated_list import ApplicationPaginatedList
+from ..types.ip_allowlist_entry import IpAllowlistEntry
 from .raw_client import AsyncRawApplicationsClient, RawApplicationsClient
 
 # this is used as the default value for optional parameters
@@ -92,6 +93,7 @@ class ApplicationsClient:
         type: str,
         permissions: typing.Optional[typing.Sequence[str]] = OMIT,
         rules: typing.Optional[typing.Sequence[AccessRule]] = OMIT,
+        ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         create_key: typing.Optional[bool] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
@@ -106,6 +108,8 @@ class ApplicationsClient:
         permissions : typing.Optional[typing.Sequence[str]]
 
         rules : typing.Optional[typing.Sequence[AccessRule]]
+
+        ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         create_key : typing.Optional[bool]
 
@@ -137,6 +141,7 @@ class ApplicationsClient:
             type=type,
             permissions=permissions,
             rules=rules,
+            ip_allowlist=ip_allowlist,
             create_key=create_key,
             idempotency_key=idempotency_key,
             request_options=request_options,
@@ -179,6 +184,7 @@ class ApplicationsClient:
         name: str,
         permissions: typing.Optional[typing.Sequence[str]] = OMIT,
         rules: typing.Optional[typing.Sequence[AccessRule]] = OMIT,
+        ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
     ) -> Application:
@@ -192,6 +198,8 @@ class ApplicationsClient:
         permissions : typing.Optional[typing.Sequence[str]]
 
         rules : typing.Optional[typing.Sequence[AccessRule]]
+
+        ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         idempotency_key : typing.Optional[str]
 
@@ -221,6 +229,7 @@ class ApplicationsClient:
             name=name,
             permissions=permissions,
             rules=rules,
+            ip_allowlist=ip_allowlist,
             idempotency_key=idempotency_key,
             request_options=request_options,
         )
@@ -367,6 +376,7 @@ class AsyncApplicationsClient:
         type: str,
         permissions: typing.Optional[typing.Sequence[str]] = OMIT,
         rules: typing.Optional[typing.Sequence[AccessRule]] = OMIT,
+        ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         create_key: typing.Optional[bool] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
@@ -381,6 +391,8 @@ class AsyncApplicationsClient:
         permissions : typing.Optional[typing.Sequence[str]]
 
         rules : typing.Optional[typing.Sequence[AccessRule]]
+
+        ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         create_key : typing.Optional[bool]
 
@@ -420,6 +432,7 @@ class AsyncApplicationsClient:
             type=type,
             permissions=permissions,
             rules=rules,
+            ip_allowlist=ip_allowlist,
             create_key=create_key,
             idempotency_key=idempotency_key,
             request_options=request_options,
@@ -470,6 +483,7 @@ class AsyncApplicationsClient:
         name: str,
         permissions: typing.Optional[typing.Sequence[str]] = OMIT,
         rules: typing.Optional[typing.Sequence[AccessRule]] = OMIT,
+        ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
     ) -> Application:
@@ -483,6 +497,8 @@ class AsyncApplicationsClient:
         permissions : typing.Optional[typing.Sequence[str]]
 
         rules : typing.Optional[typing.Sequence[AccessRule]]
+
+        ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         idempotency_key : typing.Optional[str]
 
@@ -520,6 +536,7 @@ class AsyncApplicationsClient:
             name=name,
             permissions=permissions,
             rules=rules,
+            ip_allowlist=ip_allowlist,
             idempotency_key=idempotency_key,
             request_options=request_options,
         )
