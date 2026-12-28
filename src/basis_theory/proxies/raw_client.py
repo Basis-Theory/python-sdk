@@ -17,6 +17,7 @@ from ..errors.forbidden_error import ForbiddenError
 from ..errors.not_found_error import NotFoundError
 from ..errors.unauthorized_error import UnauthorizedError
 from ..types.application import Application
+from ..types.ip_allowlist_entry import IpAllowlistEntry
 from ..types.problem_details import ProblemDetails
 from ..types.proxy import Proxy
 from ..types.proxy_paginated_list import ProxyPaginatedList
@@ -153,6 +154,7 @@ class RawProxiesClient:
         application: typing.Optional[Application] = OMIT,
         configuration: typing.Optional[typing.Dict[str, typing.Optional[str]]] = OMIT,
         require_auth: typing.Optional[bool] = OMIT,
+        unauthenticated_ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         disable_detokenization: typing.Optional[bool] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
@@ -181,6 +183,8 @@ class RawProxiesClient:
         configuration : typing.Optional[typing.Dict[str, typing.Optional[str]]]
 
         require_auth : typing.Optional[bool]
+
+        unauthenticated_ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         disable_detokenization : typing.Optional[bool]
 
@@ -219,6 +223,11 @@ class RawProxiesClient:
                 ),
                 "configuration": configuration,
                 "require_auth": require_auth,
+                "unauthenticated_ip_allowlist": convert_and_respect_annotation_metadata(
+                    object_=unauthenticated_ip_allowlist,
+                    annotation=typing.Sequence[IpAllowlistEntry],
+                    direction="write",
+                ),
                 "disable_detokenization": disable_detokenization,
             },
             headers={
@@ -366,6 +375,7 @@ class RawProxiesClient:
         application: typing.Optional[Application] = OMIT,
         configuration: typing.Optional[typing.Dict[str, typing.Optional[str]]] = OMIT,
         require_auth: typing.Optional[bool] = OMIT,
+        unauthenticated_ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         disable_detokenization: typing.Optional[bool] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
@@ -396,6 +406,8 @@ class RawProxiesClient:
         configuration : typing.Optional[typing.Dict[str, typing.Optional[str]]]
 
         require_auth : typing.Optional[bool]
+
+        unauthenticated_ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         disable_detokenization : typing.Optional[bool]
 
@@ -434,6 +446,11 @@ class RawProxiesClient:
                 ),
                 "configuration": configuration,
                 "require_auth": require_auth,
+                "unauthenticated_ip_allowlist": convert_and_respect_annotation_metadata(
+                    object_=unauthenticated_ip_allowlist,
+                    annotation=typing.Sequence[IpAllowlistEntry],
+                    direction="write",
+                ),
                 "disable_detokenization": disable_detokenization,
             },
             headers={
@@ -582,6 +599,7 @@ class RawProxiesClient:
         application: typing.Optional[Application] = OMIT,
         configuration: typing.Optional[typing.Dict[str, typing.Optional[str]]] = OMIT,
         require_auth: typing.Optional[bool] = OMIT,
+        unauthenticated_ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         disable_detokenization: typing.Optional[bool] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
@@ -608,6 +626,8 @@ class RawProxiesClient:
         configuration : typing.Optional[typing.Dict[str, typing.Optional[str]]]
 
         require_auth : typing.Optional[bool]
+
+        unauthenticated_ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         disable_detokenization : typing.Optional[bool]
 
@@ -643,6 +663,11 @@ class RawProxiesClient:
                 ),
                 "configuration": configuration,
                 "require_auth": require_auth,
+                "unauthenticated_ip_allowlist": convert_and_respect_annotation_metadata(
+                    object_=unauthenticated_ip_allowlist,
+                    annotation=typing.Sequence[IpAllowlistEntry],
+                    direction="write",
+                ),
                 "disable_detokenization": disable_detokenization,
             },
             headers={
@@ -930,6 +955,7 @@ class AsyncRawProxiesClient:
         application: typing.Optional[Application] = OMIT,
         configuration: typing.Optional[typing.Dict[str, typing.Optional[str]]] = OMIT,
         require_auth: typing.Optional[bool] = OMIT,
+        unauthenticated_ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         disable_detokenization: typing.Optional[bool] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
@@ -958,6 +984,8 @@ class AsyncRawProxiesClient:
         configuration : typing.Optional[typing.Dict[str, typing.Optional[str]]]
 
         require_auth : typing.Optional[bool]
+
+        unauthenticated_ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         disable_detokenization : typing.Optional[bool]
 
@@ -996,6 +1024,11 @@ class AsyncRawProxiesClient:
                 ),
                 "configuration": configuration,
                 "require_auth": require_auth,
+                "unauthenticated_ip_allowlist": convert_and_respect_annotation_metadata(
+                    object_=unauthenticated_ip_allowlist,
+                    annotation=typing.Sequence[IpAllowlistEntry],
+                    direction="write",
+                ),
                 "disable_detokenization": disable_detokenization,
             },
             headers={
@@ -1145,6 +1178,7 @@ class AsyncRawProxiesClient:
         application: typing.Optional[Application] = OMIT,
         configuration: typing.Optional[typing.Dict[str, typing.Optional[str]]] = OMIT,
         require_auth: typing.Optional[bool] = OMIT,
+        unauthenticated_ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         disable_detokenization: typing.Optional[bool] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
@@ -1175,6 +1209,8 @@ class AsyncRawProxiesClient:
         configuration : typing.Optional[typing.Dict[str, typing.Optional[str]]]
 
         require_auth : typing.Optional[bool]
+
+        unauthenticated_ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         disable_detokenization : typing.Optional[bool]
 
@@ -1213,6 +1249,11 @@ class AsyncRawProxiesClient:
                 ),
                 "configuration": configuration,
                 "require_auth": require_auth,
+                "unauthenticated_ip_allowlist": convert_and_respect_annotation_metadata(
+                    object_=unauthenticated_ip_allowlist,
+                    annotation=typing.Sequence[IpAllowlistEntry],
+                    direction="write",
+                ),
                 "disable_detokenization": disable_detokenization,
             },
             headers={
@@ -1363,6 +1404,7 @@ class AsyncRawProxiesClient:
         application: typing.Optional[Application] = OMIT,
         configuration: typing.Optional[typing.Dict[str, typing.Optional[str]]] = OMIT,
         require_auth: typing.Optional[bool] = OMIT,
+        unauthenticated_ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         disable_detokenization: typing.Optional[bool] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
@@ -1389,6 +1431,8 @@ class AsyncRawProxiesClient:
         configuration : typing.Optional[typing.Dict[str, typing.Optional[str]]]
 
         require_auth : typing.Optional[bool]
+
+        unauthenticated_ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         disable_detokenization : typing.Optional[bool]
 
@@ -1424,6 +1468,11 @@ class AsyncRawProxiesClient:
                 ),
                 "configuration": configuration,
                 "require_auth": require_auth,
+                "unauthenticated_ip_allowlist": convert_and_respect_annotation_metadata(
+                    object_=unauthenticated_ip_allowlist,
+                    annotation=typing.Sequence[IpAllowlistEntry],
+                    direction="write",
+                ),
                 "disable_detokenization": disable_detokenization,
             },
             headers={

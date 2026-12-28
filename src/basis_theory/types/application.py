@@ -7,6 +7,7 @@ import pydantic
 from ..core.pydantic_utilities import IS_PYDANTIC_V2, UniversalBaseModel
 from .access_rule import AccessRule
 from .application_key import ApplicationKey
+from .ip_allowlist_entry import IpAllowlistEntry
 
 
 class Application(UniversalBaseModel):
@@ -22,6 +23,7 @@ class Application(UniversalBaseModel):
     modified_at: typing.Optional[dt.datetime] = None
     permissions: typing.Optional[typing.List[str]] = None
     rules: typing.Optional[typing.List[AccessRule]] = None
+    ip_allowlist: typing.Optional[typing.List[IpAllowlistEntry]] = None
 
     if IS_PYDANTIC_V2:
         model_config: typing.ClassVar[pydantic.ConfigDict] = pydantic.ConfigDict(extra="allow", frozen=True)  # type: ignore # Pydantic v2

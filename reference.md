@@ -171,6 +171,14 @@ client.applications.create(
 <dl>
 <dd>
 
+**ip_allowlist:** `typing.Optional[typing.List[IpAllowlistEntry]]` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
 **create_key:** `typing.Optional[bool]` 
     
 </dd>
@@ -315,6 +323,14 @@ client.applications.update(
 <dd>
 
 **rules:** `typing.Optional[typing.List[AccessRule]]` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**ip_allowlist:** `typing.Optional[typing.List[IpAllowlistEntry]]` 
     
 </dd>
 </dl>
@@ -3226,6 +3242,14 @@ client.proxies.create(
 <dl>
 <dd>
 
+**unauthenticated_ip_allowlist:** `typing.Optional[typing.List[IpAllowlistEntry]]` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
 **disable_detokenization:** `typing.Optional[bool]` 
     
 </dd>
@@ -3442,6 +3466,14 @@ client.proxies.update(
 <dl>
 <dd>
 
+**unauthenticated_ip_allowlist:** `typing.Optional[typing.List[IpAllowlistEntry]]` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
 **disable_detokenization:** `typing.Optional[bool]` 
     
 </dd>
@@ -3633,6 +3665,14 @@ client.proxies.patch(
 <dd>
 
 **require_auth:** `typing.Optional[bool]` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**unauthenticated_ip_allowlist:** `typing.Optional[typing.List[IpAllowlistEntry]]` 
     
 </dd>
 </dl>

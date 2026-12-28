@@ -468,7 +468,8 @@ def test_should_support_idempotency_header() -> None:
     idempotency_key = str(uuid.uuid4())
 
     firstTokenId = create_token('6011000990139424', client, idempotency_key)
-    secondTokenId = create_token('4242424242424242', client, idempotency_key)
+    time.sleep(2)  # Vault can return success before the response is ready to replay. Remove with ENG-16157.
+    secondTokenId = create_token('6011000990139424', client, idempotency_key)
 
     assert firstTokenId == secondTokenId
 

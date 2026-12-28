@@ -19,6 +19,7 @@ from ..errors.unauthorized_error import UnauthorizedError
 from ..types.access_rule import AccessRule
 from ..types.application import Application
 from ..types.application_paginated_list import ApplicationPaginatedList
+from ..types.ip_allowlist_entry import IpAllowlistEntry
 from ..types.problem_details import ProblemDetails
 from ..types.validation_problem_details import ValidationProblemDetails
 from pydantic import ValidationError
@@ -145,6 +146,7 @@ class RawApplicationsClient:
         type: str,
         permissions: typing.Optional[typing.Sequence[str]] = OMIT,
         rules: typing.Optional[typing.Sequence[AccessRule]] = OMIT,
+        ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         create_key: typing.Optional[bool] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
@@ -159,6 +161,8 @@ class RawApplicationsClient:
         permissions : typing.Optional[typing.Sequence[str]]
 
         rules : typing.Optional[typing.Sequence[AccessRule]]
+
+        ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         create_key : typing.Optional[bool]
 
@@ -181,6 +185,9 @@ class RawApplicationsClient:
                 "permissions": permissions,
                 "rules": convert_and_respect_annotation_metadata(
                     object_=rules, annotation=typing.Sequence[AccessRule], direction="write"
+                ),
+                "ip_allowlist": convert_and_respect_annotation_metadata(
+                    object_=ip_allowlist, annotation=typing.Sequence[IpAllowlistEntry], direction="write"
                 ),
                 "create_key": create_key,
             },
@@ -321,6 +328,7 @@ class RawApplicationsClient:
         name: str,
         permissions: typing.Optional[typing.Sequence[str]] = OMIT,
         rules: typing.Optional[typing.Sequence[AccessRule]] = OMIT,
+        ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
     ) -> HttpResponse[Application]:
@@ -334,6 +342,8 @@ class RawApplicationsClient:
         permissions : typing.Optional[typing.Sequence[str]]
 
         rules : typing.Optional[typing.Sequence[AccessRule]]
+
+        ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         idempotency_key : typing.Optional[str]
 
@@ -353,6 +363,9 @@ class RawApplicationsClient:
                 "permissions": permissions,
                 "rules": convert_and_respect_annotation_metadata(
                     object_=rules, annotation=typing.Sequence[AccessRule], direction="write"
+                ),
+                "ip_allowlist": convert_and_respect_annotation_metadata(
+                    object_=ip_allowlist, annotation=typing.Sequence[IpAllowlistEntry], direction="write"
                 ),
             },
             headers={
@@ -668,6 +681,7 @@ class AsyncRawApplicationsClient:
         type: str,
         permissions: typing.Optional[typing.Sequence[str]] = OMIT,
         rules: typing.Optional[typing.Sequence[AccessRule]] = OMIT,
+        ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         create_key: typing.Optional[bool] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
@@ -682,6 +696,8 @@ class AsyncRawApplicationsClient:
         permissions : typing.Optional[typing.Sequence[str]]
 
         rules : typing.Optional[typing.Sequence[AccessRule]]
+
+        ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         create_key : typing.Optional[bool]
 
@@ -704,6 +720,9 @@ class AsyncRawApplicationsClient:
                 "permissions": permissions,
                 "rules": convert_and_respect_annotation_metadata(
                     object_=rules, annotation=typing.Sequence[AccessRule], direction="write"
+                ),
+                "ip_allowlist": convert_and_respect_annotation_metadata(
+                    object_=ip_allowlist, annotation=typing.Sequence[IpAllowlistEntry], direction="write"
                 ),
                 "create_key": create_key,
             },
@@ -846,6 +865,7 @@ class AsyncRawApplicationsClient:
         name: str,
         permissions: typing.Optional[typing.Sequence[str]] = OMIT,
         rules: typing.Optional[typing.Sequence[AccessRule]] = OMIT,
+        ip_allowlist: typing.Optional[typing.Sequence[IpAllowlistEntry]] = OMIT,
         idempotency_key: typing.Optional[str] = None,
         request_options: typing.Optional[RequestOptions] = None,
     ) -> AsyncHttpResponse[Application]:
@@ -859,6 +879,8 @@ class AsyncRawApplicationsClient:
         permissions : typing.Optional[typing.Sequence[str]]
 
         rules : typing.Optional[typing.Sequence[AccessRule]]
+
+        ip_allowlist : typing.Optional[typing.Sequence[IpAllowlistEntry]]
 
         idempotency_key : typing.Optional[str]
 
@@ -878,6 +900,9 @@ class AsyncRawApplicationsClient:
                 "permissions": permissions,
                 "rules": convert_and_respect_annotation_metadata(
                     object_=rules, annotation=typing.Sequence[AccessRule], direction="write"
+                ),
+                "ip_allowlist": convert_and_respect_annotation_metadata(
+                    object_=ip_allowlist, annotation=typing.Sequence[IpAllowlistEntry], direction="write"
                 ),
             },
             headers={
