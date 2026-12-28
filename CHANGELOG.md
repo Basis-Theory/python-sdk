@@ -1,3 +1,10 @@
+# [8.3.0](https://github.com/Basis-Theory/python-sdk/compare/v8.2.0...v8.3.0) (2026-12-28)
+
+
+### Features
+
+* **ENG-15434:** add IP allowlists for Proxies and Applications in Python SDK ([#165](https://github.com/Basis-Theory/python-sdk/issues/165)) ([652179e](https://github.com/Basis-Theory/python-sdk/commit/652179e485d5ad01f028d033d23d18741a719413))
+
 # [8.2.0](https://github.com/Basis-Theory/python-sdk/compare/v8.1.1...v8.2.0) (2026-12-16)
 
 
