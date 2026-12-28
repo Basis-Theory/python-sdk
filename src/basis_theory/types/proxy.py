@@ -29,7 +29,11 @@ class Proxy(UniversalBaseModel):
     configuration: typing.Optional[typing.Dict[str, typing.Optional[str]]] = None
     proxy_host: typing.Optional[str] = None
     timeout: typing.Optional[int] = None
-    disable_detokenization: typing.Optional[bool] = None
+    disable_detokenization: typing.Optional[bool] = pydantic.Field(default=None)
+    """
+    When true, expressions in the request body and request headers are forwarded as literal text.
+    """
+
     client_certificate: typing.Optional[str] = None
     requested: typing.Optional[RequestedProxy] = None
     created_by: typing.Optional[str] = None
